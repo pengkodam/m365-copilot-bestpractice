@@ -1,0 +1,749 @@
+---
+import { getCollection } from 'astro:content';
+
+const rawPrompts = await getCollection('prompts');
+
+const sourceRank: Record<string, number> = {
+  'original-curated': 0,
+  'microsoft-official': 1,
+  'open-repo-pnp': 2,
+};
+
+const prompts = [...rawPrompts].sort((a, b) => {
+  const rankDiff = (sourceRank[a.data.source_type] ?? 9) - (sourceRank[b.data.source_type] ?? 9);
+  if (rankDiff !== 0) return rankDiff;
+  // Within open-repo-pnp, put pnp/copilot-pro-dev-samples right after curated/official
+  const aProDev = a.data.source_repo === 'pnp/copilot-pro-dev-samples' ? 0 : 1;
+  const bProDev = b.data.source_repo === 'pnp/copilot-pro-dev-samples' ? 0 : 1;
+  if (aProDev !== bProDev) return aProDev - bProDev;
+  return a.data.title.localeCompare(b.data.title);
+});
+
+const APP_LABELS: Record<string, string> = {
+  'copilot-chat-work': 'Copilot Chat (Work)',
+  'excel-python': 'Excel Python (=PY)',
+  analyst: 'Analyst Agent',
+  researcher: 'Researcher Agent',
+  word: 'Word',
+  powerpoint: 'PowerPoint',
+  teams: 'Teams',
+  outlook: 'Outlook',
+  'pages-notebooks': 'Pages & Notebooks',
+  'declarative-agent': 'Declarative Agent',
+  'copilot-studio-sdk': 'Copilot Studio / SDK',
+};
+
+const FOCUS_LABELS: Record<string, string> = {
+  'python-data': 'Python & Data',
+  'token-optimization': 'Token Optimization',
+  'declarative-agents': 'Declarative Agents',
+  'engineering-workflow': 'Engineering Workflow',
+  governance: 'Governance',
+};
+
+const LICENSE_LABELS: Record<string, string> = {
+  'm365-copilot-license': 'M365 Copilot License',
+  'copilot-chat-metered': 'Copilot Chat / Metered',
+  'custom-engine-azure': 'Custom Engine / Azure',
+};
+
+function getSourceBadgeLabel(sourceType: string, sourceRepo?: string): string {
+  if (sourceType === 'original-curated') return 'Playbook Curated';
+  if (sourceType === 'microsoft-official') return 'Microsoft Official';
+  if (sourceRepo === 'pnp/copilot-pro-dev-samples') return 'PnP Pro-Dev';
+  if (sourceRepo === 'pnp/copilot-prompts') return 'PnP Prompts';
+  return 'Open Repo';
+}
+
+function stripCodeFence(body: string | undefined): string {
+  if (!body) return '';
+  const trimmed = body.trim();
+  const match = trimmed.match(/^(`{3,4})[a-zA-Z0-9_-]*\r?\n([\s\S]*?)\r?\n\1$/);
+  if (match) return match[2].trim();
+  return trimmed;
+}
+
+function escapeHtml(text: string): string {
+  return text
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
+}
+
+function highlightPlaceholders(raw: string): string {
+  const escaped = escapeHtml(raw);
+  return escaped.replace(
+    /(\[[A-Z0-9_/-]{2,}\]|\{[A-Za-z0-9_/-]{2,}\})/g,
+    '<mark class="pe-placeholder">$1</mark>'
+  );
+}
+
+const appCounts = new Map<string, number>();
+for (const entry of prompts) {
+  appCounts.set(entry.data.app, (appCounts.get(entry.data.app) ?? 0) + 1);
+}
+
+const orderedApps = Object.keys(APP_LABELS).filter((app) => (appCounts.get(app) ?? 0) > 0);
+const curatedCount = prompts.filter((p) => p.data.source_type !== 'open-repo-pnp').length;
+---
+
+<section class="pe-root" data-prompt-explorer>
+  <div class="pe-banner">
+    <strong>100% Microsoft 365 Copilot</strong> — Every prompt and agent instruction below targets Microsoft Graph, M365 apps, Excel <code>=PY()</code>, Declarative Agents, or M365 Python SDKs. Zero GitHub Copilot entries.
+  </div>
+
+  <div class="pe-controls">
+    <div class="pe-search-row">
+      <label class="pe-sr-only" for="pe-search">Search prompts</label>
+      <input
+        id="pe-search"
+        type="search"
+        placeholder="Search prompts, Python =PY(), Declarative Agents, Ponytail, SKILL.md, OBO..."
+        autocomplete="off"
+      />
+      <select id="pe-license" aria-label="Filter by license tier">
+        <option value="all">All License Tiers</option>
+        {Object.entries(LICENSE_LABELS).map(([val, label]) => (
+          <option value={val}>{label}</option>
+        ))}
+      </select>
+      <select id="pe-source" aria-label="Filter by source">
+        <option value="all">All Sources ({prompts.length})</option>
+        <option value="original-curated">Playbook Curated</option>
+        <option value="microsoft-official">Microsoft Official</option>
+        <option value="repo:pnp/copilot-pro-dev-samples">PnP Pro-Dev Samples</option>
+        <option value="repo:pnp/copilot-prompts">PnP Prompts</option>
+      </select>
+      <select id="pe-sort" aria-label="Sort prompts">
+        <option value="default">Sort: Curated &amp; Pro-Dev First</option>
+        <option value="tokens-asc">Sort: Lowest Tokens (Ponytail)</option>
+        <option value="title-asc">Sort: Title A–Z</option>
+      </select>
+    </div>
+
+    <div class="pe-filter-group">
+      <span class="pe-filter-label">Focus:</span>
+      <div class="pe-pills" data-focus-pills>
+        <button type="button" class="pe-pill is-active" data-focus="all" aria-pressed="true">
+          All Focus Areas
+        </button>
+        {Object.entries(FOCUS_LABELS).map(([val, label]) => (
+          <button type="button" class="pe-pill" data-focus={val} aria-pressed="false">
+            {label}
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div class="pe-filter-group">
+      <span class="pe-filter-label">App / Surface:</span>
+      <div class="pe-pills" data-app-pills>
+        <button type="button" class="pe-pill is-active" data-app="all" aria-pressed="true">
+          All ({prompts.length})
+        </button>
+        {orderedApps.map((app) => (
+          <button type="button" class="pe-pill" data-app={app} aria-pressed="false">
+            {APP_LABELS[app]} ({appCounts.get(app)})
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div class="pe-status-row">
+      <div class="pe-status-left">
+        <span class="pe-count" data-visible-count>
+          Showing {prompts.length} of {prompts.length} prompts
+        </span>
+        <label class="pe-toggle-label">
+          <input type="checkbox" id="pe-curated-only" />
+          <span>Curated Python &amp; Ponytail Dev Only ({curatedCount})</span>
+        </label>
+      </div>
+      <button type="button" class="pe-reset-btn" data-reset-filters>
+        Reset Filters
+      </button>
+    </div>
+  </div>
+
+  <div class="pe-empty" data-empty-state hidden>
+    No M365 Copilot prompts match those filters. Try clearing one filter or resetting.
+  </div>
+
+  <div class="pe-grid" data-prompt-grid>
+    {prompts.map((entry, idx) => {
+      const promptText = stripCodeFence(entry.body);
+      const charCount = promptText.length;
+      const tokenEst = Math.max(1, Math.ceil(charCount / 4));
+      const isDeclarative = entry.data.app === 'declarative-agent';
+      const sourceLabel = getSourceBadgeLabel(entry.data.source_type, entry.data.source_repo);
+      const searchBlob = [
+        entry.data.title,
+        entry.data.summary,
+        promptText,
+        ...entry.data.prerequisites,
+        ...entry.data.graph_sources,
+        ...entry.data.source_authors,
+        entry.data.source_repo ?? '',
+      ]
+        .join(' ')
+        .toLowerCase();
+
+      return (
+        <article
+          class="pe-card"
+          data-prompt-card
+          data-order={String(idx)}
+          data-chars={String(charCount)}
+          data-title={entry.data.title.toLowerCase()}
+          data-app={entry.data.app}
+          data-focus={entry.data.focus.join(',')}
+          data-license={entry.data.license_tier}
+          data-source={entry.data.source_type}
+          data-repo={entry.data.source_repo ?? ''}
+          data-search={searchBlob}
+        >
+          <header class="pe-card-header">
+            <div class="pe-badges">
+              <span class="playbook-badge playbook-badge--accent">
+                {APP_LABELS[entry.data.app] ?? entry.data.app}
+              </span>
+              <span class="playbook-badge">
+                {LICENSE_LABELS[entry.data.license_tier] ?? entry.data.license_tier}
+              </span>
+              <span class="playbook-badge">
+                {sourceLabel} · {entry.data.source_license}
+              </span>
+              <span
+                class:list={[
+                  'playbook-badge',
+                  isDeclarative && charCount <= 8000 ? 'playbook-badge--ok' : '',
+                  isDeclarative && charCount > 8000 ? 'playbook-badge--warn' : '',
+                ]}
+                title="Exact prompt character count and ~4 chars/token estimate"
+              >
+                {charCount.toLocaleString()} chars / ~{tokenEst.toLocaleString()} tok
+                {isDeclarative && charCount <= 8000 ? ' · <8k cap' : ''}
+              </span>
+            </div>
+            <h2 class="pe-card-title">{entry.data.title}</h2>
+            <p class="pe-card-summary">{entry.data.summary}</p>
+          </header>
+
+          <div class="pe-code-wrap">
+            <div class="pe-code-toolbar">
+              <span class="pe-code-meta">
+                {entry.data.focus.map((f) => FOCUS_LABELS[f] ?? f).join(' · ')}
+              </span>
+              <button
+                type="button"
+                class="pe-copy-btn"
+                data-copy-btn
+                data-prompt-raw={promptText}
+              >
+                Copy Prompt
+              </button>
+            </div>
+            <pre class="pe-pre"><code set:html={highlightPlaceholders(promptText)} /></pre>
+          </div>
+
+          <div class="pe-details-row">
+            {entry.data.prerequisites.length > 0 && (
+              <details class="pe-details">
+                <summary>M365 Prerequisites &amp; Gotchas ({entry.data.prerequisites.length})</summary>
+                <ul>
+                  {entry.data.prerequisites.map((item) => (
+                    <li>{item}</li>
+                  ))}
+                  {entry.data.graph_sources.length > 0 && (
+                    <li>
+                      <strong>Graph / Inputs:</strong> {entry.data.graph_sources.join(', ')}
+                    </li>
+                  )}
+                </ul>
+              </details>
+            )}
+
+            {entry.data.gces && (
+              <details class="pe-details">
+                <summary>GCES Breakdown (Goal / Context / Expectations / Source)</summary>
+                <ul>
+                  <li><strong>Goal:</strong> {entry.data.gces.goal}</li>
+                  <li><strong>Context:</strong> {entry.data.gces.context}</li>
+                  <li><strong>Expectations:</strong> {entry.data.gces.expectations}</li>
+                  <li><strong>Source:</strong> {entry.data.gces.source}</li>
+                </ul>
+              </details>
+            )}
+          </div>
+
+          <footer class="pe-card-footer">
+            <span>
+              <strong>Authors:</strong>{' '}
+              {entry.data.source_authors.length > 0
+                ? entry.data.source_authors.join(', ')
+                : 'Community'}
+              {' · '}
+              <strong>Verified:</strong> {entry.data.last_verified}
+            </span>
+            <a
+              href={entry.data.source_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pe-source-link"
+            >
+              Source ({entry.data.source_repo ?? 'Reference'}) ↗
+            </a>
+          </footer>
+        </article>
+      );
+    })}
+  </div>
+</section>
+
+<style>
+  .pe-root {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 0.5rem;
+  }
+
+  .pe-banner {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--sl-color-accent);
+    background: color-mix(in srgb, var(--sl-color-accent) 10%, transparent);
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .pe-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    padding: 1rem;
+    border-radius: 0.6rem;
+    border: 1px solid var(--sl-color-hairline);
+    background: var(--sl-color-bg-nav);
+  }
+
+  .pe-search-row {
+    display: grid;
+    grid-template-columns: 1fr auto auto auto;
+    gap: 0.5rem;
+  }
+
+  @media (max-width: 900px) {
+    .pe-search-row {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .pe-search-row input,
+  .pe-search-row select {
+    padding: 0.5rem 0.7rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--sl-color-gray-5);
+    background: var(--sl-color-bg);
+    color: var(--sl-color-text);
+    font-size: 0.86rem;
+  }
+
+  .pe-filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .pe-filter-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--sl-color-gray-3);
+  }
+
+  .pe-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .pe-pill {
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid var(--sl-color-gray-5);
+    background: var(--sl-color-bg);
+    color: var(--sl-color-text);
+    transition: border-color 0.15s, background 0.15s;
+  }
+
+  .pe-pill:hover {
+    border-color: var(--sl-color-accent);
+  }
+
+  .pe-pill.is-active {
+    border-color: var(--sl-color-accent);
+    background: var(--sl-color-accent);
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .pe-status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding-top: 0.45rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    font-size: 0.85rem;
+  }
+
+  .pe-status-left {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .pe-count {
+    font-weight: 600;
+    color: var(--sl-color-gray-2);
+  }
+
+  .pe-toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.84rem;
+    color: var(--sl-color-accent-high);
+  }
+
+  .pe-reset-btn {
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 0.35rem;
+    border: 1px solid var(--sl-color-gray-5);
+    background: transparent;
+    color: var(--sl-color-text);
+  }
+
+  .pe-reset-btn:hover {
+    border-color: var(--sl-color-accent);
+  }
+
+  .pe-empty {
+    padding: 2rem 1rem;
+    text-align: center;
+    border: 1px dashed var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+    color: var(--sl-color-gray-3);
+  }
+
+  .pe-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+
+  .pe-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1.1rem;
+    border-radius: 0.65rem;
+    border: 1px solid var(--sl-color-hairline);
+    background: var(--sl-color-bg-nav);
+  }
+
+  .pe-card[hidden] {
+    display: none;
+  }
+
+  .pe-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .pe-card-title {
+    margin: 0 0 0.3rem 0 !important;
+    font-size: 1.15rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .pe-card-summary {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--sl-color-gray-2);
+    line-height: 1.45;
+  }
+
+  .pe-code-wrap {
+    border: 1px solid var(--sl-color-hairline);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background: var(--sl-color-bg);
+  }
+
+  .pe-code-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.75rem;
+    border-bottom: 1px solid var(--sl-color-hairline);
+    background: color-mix(in srgb, var(--sl-color-gray-6) 45%, transparent);
+    font-size: 0.78rem;
+  }
+
+  .pe-code-meta {
+    color: var(--sl-color-gray-3);
+    font-weight: 600;
+  }
+
+  .pe-copy-btn {
+    cursor: pointer;
+    padding: 0.25rem 0.65rem;
+    border-radius: 0.35rem;
+    border: 1px solid var(--sl-color-accent);
+    background: color-mix(in srgb, var(--sl-color-accent) 16%, transparent);
+    color: var(--sl-color-text);
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  .pe-copy-btn:hover {
+    background: var(--sl-color-accent);
+    color: #ffffff;
+  }
+
+  .pe-pre {
+    margin: 0 !important;
+    padding: 0.85rem !important;
+    max-height: 22rem;
+    overflow: auto;
+    font-size: 0.83rem !important;
+    line-height: 1.48 !important;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: transparent !important;
+    border: none !important;
+  }
+
+  :global(.pe-placeholder) {
+    padding: 0.05rem 0.25rem;
+    border-radius: 0.25rem;
+    background: color-mix(in srgb, #e5a00d 26%, transparent);
+    color: inherit;
+    font-weight: 700;
+  }
+
+  .pe-details-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .pe-details {
+    border: 1px solid var(--sl-color-hairline);
+    border-radius: 0.45rem;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.86rem;
+    background: var(--sl-color-bg);
+  }
+
+  .pe-details summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .pe-details ul {
+    margin: 0.45rem 0 0.2rem 1.1rem;
+    padding: 0;
+  }
+
+  .pe-details li {
+    margin-bottom: 0.25rem;
+  }
+
+  .pe-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--sl-color-gray-3);
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--sl-color-hairline);
+  }
+
+  .pe-source-link {
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .pe-source-link:hover {
+    text-decoration: underline;
+  }
+
+  .pe-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-prompt-explorer]');
+  if (root) {
+    const searchInput = root.querySelector<HTMLInputElement>('#pe-search');
+    const licenseSelect = root.querySelector<HTMLSelectElement>('#pe-license');
+    const sourceSelect = root.querySelector<HTMLSelectElement>('#pe-source');
+    const sortSelect = root.querySelector<HTMLSelectElement>('#pe-sort');
+    const curatedToggle = root.querySelector<HTMLInputElement>('#pe-curated-only');
+    const appButtons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-app-pills] [data-app]'));
+    const focusButtons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-focus-pills] [data-focus]'));
+    const grid = root.querySelector<HTMLElement>('[data-prompt-grid]');
+    const cards = Array.from(root.querySelectorAll<HTMLElement>('[data-prompt-card]'));
+    const countEl = root.querySelector<HTMLElement>('[data-visible-count]');
+    const emptyEl = root.querySelector<HTMLElement>('[data-empty-state]');
+    const resetBtn = root.querySelector<HTMLButtonElement>('[data-reset-filters]');
+
+    let activeApp = 'all';
+    let activeFocus = 'all';
+
+    function applySort() {
+      if (!grid) return;
+      const mode = sortSelect?.value ?? 'default';
+      const sorted = [...cards].sort((a, b) => {
+        if (mode === 'tokens-asc') {
+          return Number(a.dataset.chars ?? 0) - Number(b.dataset.chars ?? 0);
+        }
+        if (mode === 'title-asc') {
+          return (a.dataset.title ?? '').localeCompare(b.dataset.title ?? '');
+        }
+        return Number(a.dataset.order ?? 0) - Number(b.dataset.order ?? 0);
+      });
+      for (const card of sorted) {
+        grid.appendChild(card);
+      }
+    }
+
+    function applyFilters() {
+      const q = (searchInput?.value ?? '').trim().toLowerCase();
+      const lic = licenseSelect?.value ?? 'all';
+      const src = sourceSelect?.value ?? 'all';
+      const curatedOnly = Boolean(curatedToggle?.checked);
+      let visible = 0;
+
+      for (const card of cards) {
+        const cardApp = card.dataset.app ?? '';
+        const cardFocus = (card.dataset.focus ?? '').split(',');
+        const cardLic = card.dataset.license ?? '';
+        const cardSrc = card.dataset.source ?? '';
+        const cardRepo = card.dataset.repo ?? '';
+        const cardSearch = card.dataset.search ?? '';
+
+        const matchApp = activeApp === 'all' || cardApp === activeApp;
+        const matchFocus = activeFocus === 'all' || cardFocus.includes(activeFocus);
+        const matchLic = lic === 'all' || cardLic === lic;
+        const matchSrc =
+          src === 'all'
+            ? true
+            : src.startsWith('repo:')
+              ? cardRepo === src.slice(5)
+              : cardSrc === src;
+        const matchCurated = !curatedOnly || cardSrc !== 'open-repo-pnp';
+        const matchQuery = !q || cardSearch.includes(q);
+
+        const show = matchApp && matchFocus && matchLic && matchSrc && matchCurated && matchQuery;
+        card.hidden = !show;
+        if (show) visible += 1;
+      }
+
+      if (countEl) {
+        countEl.textContent = `Showing ${visible} of ${cards.length} prompts`;
+      }
+      if (emptyEl) {
+        emptyEl.hidden = visible > 0;
+      }
+    }
+
+    function setActivePill(buttons: HTMLButtonElement[], value: string, attr: 'app' | 'focus') {
+      for (const btn of buttons) {
+        const isMatch = btn.dataset[attr] === value;
+        btn.classList.toggle('is-active', isMatch);
+        btn.setAttribute('aria-pressed', String(isMatch));
+      }
+    }
+
+    searchInput?.addEventListener('input', applyFilters);
+    licenseSelect?.addEventListener('change', applyFilters);
+    sourceSelect?.addEventListener('change', applyFilters);
+    curatedToggle?.addEventListener('change', applyFilters);
+    sortSelect?.addEventListener('change', applySort);
+
+    for (const btn of appButtons) {
+      btn.addEventListener('click', () => {
+        activeApp = btn.dataset.app ?? 'all';
+        setActivePill(appButtons, activeApp, 'app');
+        applyFilters();
+      });
+    }
+
+    for (const btn of focusButtons) {
+      btn.addEventListener('click', () => {
+        activeFocus = btn.dataset.focus ?? 'all';
+        setActivePill(focusButtons, activeFocus, 'focus');
+        applyFilters();
+      });
+    }
+
+    resetBtn?.addEventListener('click', () => {
+      activeApp = 'all';
+      activeFocus = 'all';
+      if (searchInput) searchInput.value = '';
+      if (licenseSelect) licenseSelect.value = 'all';
+      if (sourceSelect) sourceSelect.value = 'all';
+      if (sortSelect) sortSelect.value = 'default';
+      if (curatedToggle) curatedToggle.checked = false;
+      setActivePill(appButtons, 'all', 'app');
+      setActivePill(focusButtons, 'all', 'focus');
+      applySort();
+      applyFilters();
+    });
+
+    root.addEventListener('click', async (event) => {
+      const target = event.target;
+      if (!(target instanceof HTMLElement)) return;
+      const copyBtn = target.closest<HTMLButtonElement>('[data-copy-btn]');
+      if (!copyBtn) return;
+
+      const raw = copyBtn.dataset.promptRaw ?? '';
+      try {
+        await navigator.clipboard.writeText(raw);
+        const orig = copyBtn.textContent ?? 'Copy Prompt';
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => {
+          copyBtn.textContent = orig;
+        }, 1600);
+      } catch {
+        copyBtn.textContent = 'Copy Failed';
+      }
+    });
+  }
+</script>

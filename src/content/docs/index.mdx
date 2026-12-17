@@ -1,0 +1,41 @@
+---
+title: M365 Copilot Dev Playbook
+description: Programmer-focused, Python-first Microsoft 365 Copilot best practices, Ponytail token optimization, and an M365-only prompt library.
+template: splash
+hero:
+  tagline: Python-first engineering playbooks, Ponytail token optimization, and an M365-only prompt library — strictly Microsoft 365 Copilot, zero IDE coding noise.
+  actions:
+    - text: Open Prompt Explorer
+      link: prompts/
+      icon: right-arrow
+      variant: primary
+    - text: Ponytail Token Optimization
+      link: token-optimization/ponytail-for-m365/
+      variant: secondary
+    - text: Python Ecosystem Guide
+      link: python/overview/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid stagger>
+  {/* allow-gh-copilot-disambiguation */}
+  <Card title="100% M365 Copilot — 0% GitHub Copilot" icon="approve-check">
+    {/* allow-gh-copilot-disambiguation */}
+    Every prompt and guide is grounded in **Microsoft Graph**, M365 apps, Declarative Agents, and Copilot Studio. Automated CI validation blocks IDE/GitHub Copilot contamination.
+    [Read the boundary policy](start-here/m365-vs-github-copilot/)
+  </Card>
+  <Card title="Python-First Engineering" icon="laptop">
+    Deep coverage of `microsoft/Agents-for-python`, `microsoft/Agents-M365Copilot` (Retrieval API), Excel `=PY()`, Analyst verification, and lean FastAPI / FastMCP plugins.
+    [Explore Python offerings](python/overview/)
+  </Card>
+  <Card title="Ponytail Token & Context Optimization" icon="rocket">
+    Adapted from `DietrichGebert/ponytail` to M365's 8,000-character Declarative Agent cap, 20k `SKILL.md` progressive disclosure, narrow Graph scoping, and XPIA defenses.
+    [Learn the M365 Decision Ladder](token-optimization/ponytail-for-m365/)
+  </Card>
+  <Card title="Vetted Open Repos + Official Microsoft" icon="open-book">
+    **195** M365-only prompts & Declarative Agent instructions (`114` from `pnp/copilot-prompts`, `47` from `pnp/copilot-pro-dev-samples`, plus `34` original Python/Ponytail templates).
+    [Browse the Interactive Prompt Explorer](prompts/)
+  </Card>
+</CardGrid>

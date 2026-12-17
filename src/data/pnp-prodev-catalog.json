@@ -1,0 +1,1956 @@
+{
+  "source_repo": "pnp/copilot-pro-dev-samples",
+  "upstream_commit": "4a96495",
+  "upstream_license": "MIT",
+  "catalog_count": 98,
+  "python_samples_count": 10,
+  "mcp_samples_count": 4,
+  "imported_instructions_count": 47,
+  "skipped_count": 17,
+  "imported": [
+    {
+      "file": "pnp-prodev-da-adaptive-card-inline-edit-python.md",
+      "sample": "da-adaptive-card-inline-edit-python",
+      "has_python": true,
+      "chars": 313
+    },
+    {
+      "file": "pnp-prodev-da-repairs-oauth-python.md",
+      "sample": "da-repairs-oauth-python",
+      "has_python": true,
+      "chars": 361
+    },
+    {
+      "file": "pnp-prodev-da-ristorante-api-python.md",
+      "sample": "da-ristorante-api-python",
+      "has_python": true,
+      "chars": 2706
+    },
+    {
+      "file": "pnp-prodev-da-snowwizard-python.md",
+      "sample": "da-snowwizard-python",
+      "has_python": true,
+      "chars": 900
+    },
+    {
+      "file": "pnp-prodev-da-trey-research-auth-python.md",
+      "sample": "da-trey-research-auth-python",
+      "has_python": true,
+      "chars": 927
+    },
+    {
+      "file": "pnp-prodev-da-trey-research-python.md",
+      "sample": "da-trey-research-python",
+      "has_python": true,
+      "chars": 926
+    },
+    {
+      "file": "pnp-prodev-da-environmentsustainability.md",
+      "sample": "da-environmentSustainability",
+      "has_python": false,
+      "chars": 1202
+    },
+    {
+      "file": "pnp-prodev-da-pnpscriptsamplesagent.md",
+      "sample": "da-PnPScriptSamplesAgent",
+      "has_python": false,
+      "chars": 2366
+    },
+    {
+      "file": "pnp-prodev-da-sp-agents-finder.md",
+      "sample": "da-sp-agents-finder",
+      "has_python": false,
+      "chars": 1406
+    },
+    {
+      "file": "pnp-prodev-da-azureopenai.md",
+      "sample": "da-azureopenai",
+      "has_python": false,
+      "chars": 795
+    },
+    {
+      "file": "pnp-prodev-da-blogposthelper.md",
+      "sample": "da-BlogPostHelper",
+      "has_python": false,
+      "chars": 3000
+    },
+    {
+      "file": "pnp-prodev-da-canvasstudent.md",
+      "sample": "da-CanvasStudent",
+      "has_python": false,
+      "chars": 5985
+    },
+    {
+      "file": "pnp-prodev-da-canvasteacher.md",
+      "sample": "da-CanvasTeacher",
+      "has_python": false,
+      "chars": 3727
+    },
+    {
+      "file": "pnp-prodev-da-careercoach.md",
+      "sample": "da-CareerCoach",
+      "has_python": false,
+      "chars": 3237
+    },
+    {
+      "file": "pnp-prodev-da-cliform365-helper.md",
+      "sample": "da-CLIForM365-helper",
+      "has_python": false,
+      "chars": 3585
+    },
+    {
+      "file": "pnp-prodev-da-docfinder.md",
+      "sample": "da-DocFinder",
+      "has_python": false,
+      "chars": 459
+    },
+    {
+      "file": "pnp-prodev-da-dynamics365-advisor.md",
+      "sample": "da-dynamics365-advisor",
+      "has_python": false,
+      "chars": 620
+    },
+    {
+      "file": "pnp-prodev-da-executive-helper.md",
+      "sample": "da-executive-helper",
+      "has_python": false,
+      "chars": 5440
+    },
+    {
+      "file": "pnp-prodev-da-foodbank-friend.md",
+      "sample": "da-foodbank-friend",
+      "has_python": false,
+      "chars": 3598
+    },
+    {
+      "file": "pnp-prodev-da-geolocator-game.md",
+      "sample": "da-geolocator-game",
+      "has_python": false,
+      "chars": 606
+    },
+    {
+      "file": "pnp-prodev-da-hrhelpdesk.md",
+      "sample": "da-HRHelpdesk",
+      "has_python": false,
+      "chars": 3470
+    },
+    {
+      "file": "pnp-prodev-da-ideacoach.md",
+      "sample": "da-IdeaCoach",
+      "has_python": false,
+      "chars": 3674
+    },
+    {
+      "file": "pnp-prodev-da-ithelpdesk.md",
+      "sample": "da-ITHelpdesk",
+      "has_python": false,
+      "chars": 4423
+    },
+    {
+      "file": "pnp-prodev-da-learningcoach.md",
+      "sample": "da-LearningCoach",
+      "has_python": false,
+      "chars": 3016
+    },
+    {
+      "file": "pnp-prodev-da-m365-roadmap-tracker.md",
+      "sample": "da-m365-roadmap-tracker",
+      "has_python": false,
+      "chars": 2939
+    },
+    {
+      "file": "pnp-prodev-da-microsoftdocssearchagent.md",
+      "sample": "da-microsoftdocssearchagent",
+      "has_python": false,
+      "chars": 5136
+    },
+    {
+      "file": "pnp-prodev-da-pmspecreviewer.md",
+      "sample": "da-PMSpecReviewer",
+      "has_python": false,
+      "chars": 5347
+    },
+    {
+      "file": "pnp-prodev-da-pnpassistant.md",
+      "sample": "da-pnpassistant",
+      "has_python": false,
+      "chars": 784
+    },
+    {
+      "file": "pnp-prodev-da-postpilotagent.md",
+      "sample": "da-PostPilotAgent",
+      "has_python": false,
+      "chars": 747
+    },
+    {
+      "file": "pnp-prodev-da-presentationagent.md",
+      "sample": "da-PresentationAgent",
+      "has_python": false,
+      "chars": 1976
+    },
+    {
+      "file": "pnp-prodev-da-product-support.md",
+      "sample": "da-product-support",
+      "has_python": false,
+      "chars": 484
+    },
+    {
+      "file": "pnp-prodev-da-promptcoach.md",
+      "sample": "da-PromptCoach",
+      "has_python": false,
+      "chars": 3848
+    },
+    {
+      "file": "pnp-prodev-da-qna-graphapi-plugin.md",
+      "sample": "da-qna-graphapi-plugin",
+      "has_python": false,
+      "chars": 601
+    },
+    {
+      "file": "pnp-prodev-da-resolvemate-api.md",
+      "sample": "da-resolvemate-api",
+      "has_python": false,
+      "chars": 243
+    },
+    {
+      "file": "pnp-prodev-da-resource-allocation.md",
+      "sample": "da-resource-allocation",
+      "has_python": false,
+      "chars": 1917
+    },
+    {
+      "file": "pnp-prodev-da-ristorante-api-csharp.md",
+      "sample": "da-ristorante-api-csharp",
+      "has_python": false,
+      "chars": 2707
+    },
+    {
+      "file": "pnp-prodev-da-ristorante-api-devproxy-entra-sso.md",
+      "sample": "da-ristorante-api-devproxy-entra-sso",
+      "has_python": false,
+      "chars": 2706
+    },
+    {
+      "file": "pnp-prodev-da-rubberduck.md",
+      "sample": "da-RubberDuck",
+      "has_python": false,
+      "chars": 2820
+    },
+    {
+      "file": "pnp-prodev-da-salesgenie.md",
+      "sample": "da-SalesGenie",
+      "has_python": false,
+      "chars": 6424
+    },
+    {
+      "file": "pnp-prodev-da-sharepoint-data-manager.md",
+      "sample": "da-sharepoint-data-manager",
+      "has_python": false,
+      "chars": 3416
+    },
+    {
+      "file": "pnp-prodev-da-smart-router-multiagent.md",
+      "sample": "da-smart-router-multiagent",
+      "has_python": false,
+      "chars": 1871
+    },
+    {
+      "file": "pnp-prodev-da-teacher.md",
+      "sample": "da-teacher",
+      "has_python": false,
+      "chars": 3109
+    },
+    {
+      "file": "pnp-prodev-da-todo-tasks-graphapi-plugin.md",
+      "sample": "da-todo-tasks-graphapi-plugin",
+      "has_python": false,
+      "chars": 1532
+    },
+    {
+      "file": "pnp-prodev-da-visual-mind-agent.md",
+      "sample": "da-visual-mind-agent",
+      "has_python": false,
+      "chars": 4209
+    },
+    {
+      "file": "pnp-prodev-da-volunteeringapp.md",
+      "sample": "da-volunteeringapp",
+      "has_python": false,
+      "chars": 4486
+    },
+    {
+      "file": "pnp-prodev-da-writingcoach.md",
+      "sample": "da-WritingCoach",
+      "has_python": false,
+      "chars": 1773
+    },
+    {
+      "file": "pnp-prodev-da-xboxgamemaster.md",
+      "sample": "da-XBoxGameMaster",
+      "has_python": false,
+      "chars": 384
+    }
+  ],
+  "skipped": [
+    {
+      "sample": "da-repairs-oauth-validated-python",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-adaptive-card-inline-edit-js",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-repairs-oauth-js",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-repairs-oauth-validated-js",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-ristorante-api-js",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-snowwizard-js",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-trey-research-auth-js",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-adaptive-card-inline-edit-csharp",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-repairs-oauth-csharp",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-repairs-oauth-validated-csharp",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-ristorante-api-devproxy",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-ristorante-api-devproxy-apikey",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-ristorante-api-devproxy-oauth",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-snowwizard-cs",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-trey-research",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-trey-research-auth-csharp",
+      "reason": "duplicate_instruction_variant"
+    },
+    {
+      "sample": "da-trey-research-cs",
+      "reason": "duplicate_instruction_variant"
+    }
+  ],
+  "samples": [
+    {
+      "slug": "cea-techpulse-python",
+      "title": "TechPulse - Custom Engine Agent for Real-Time Technology News (Python)",
+      "shortDescription": "An intelligent tech news companion powered by Microsoft 365 Agents SDK and Model Context Protocol (MCP)",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": true,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": true,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/cea-techpulse-python",
+      "authors": [
+        "Ajay Jadhav"
+      ],
+      "last_verified": "2026-10-27"
+    },
+    {
+      "slug": "da-adaptive-card-dialog-python",
+      "title": "Adaptive Card Dialog (Python)",
+      "shortDescription": "A declarative agent demonstrating how to open YouTube videos and interactive HTML quizzes in dialog boxes from Adaptive Cards in Microsoft 365 Copilot",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-adaptive-card-dialog-python",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-04-20"
+    },
+    {
+      "slug": "da-adaptive-card-inline-edit-python",
+      "title": "Adaptive Card Inline Edit",
+      "shortDescription": "A declarative agent demonstrating inline editing of Adaptive Card responses in Microsoft 365 Copilot",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-adaptive-card-inline-edit-python",
+      "authors": [
+        "Harikrishnan",
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-04-13"
+    },
+    {
+      "slug": "da-repairs-oauth-python",
+      "title": "Declarative for Microsoft 365 Copilot with an API plugin connected to an API secured with OAuth (Python)",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to a Python Azure Function API secured with OAuth.",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-repairs-oauth-python",
+      "authors": [],
+      "last_verified": "2024-10-11"
+    },
+    {
+      "slug": "da-repairs-oauth-validated-python",
+      "title": "Declarative Agent with OAuth-secured API Plugin (Python)",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to an API secured with OAuth. The project contains a Python Azure Function that validates Entra ID tokens.",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-repairs-oauth-validated-python",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-05-07"
+    },
+    {
+      "slug": "da-ristorante-api-python",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot (Python)",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an anonymous API built with Python Azure Functions.",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-python",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-05-04"
+    },
+    {
+      "slug": "da-snowwizard-python",
+      "title": "Copilot Snow Wizard (Python)",
+      "shortDescription": "M365 Declarative Copilot that interfaces with ServiceNow to list and create incidents using Python Azure Functions",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-snowwizard-python",
+      "authors": [
+        "Ajay Jadhav"
+      ],
+      "last_verified": "2024-10-11"
+    },
+    {
+      "slug": "da-trey-research-auth-python",
+      "title": "Trey Research Python Auth",
+      "shortDescription": "This sample demonstrates how to create a Python-based agent that interacts with a protected consulting API to provide information about consultants and projects.",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-trey-research-auth-python",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-05-15"
+    },
+    {
+      "slug": "da-trey-research-python",
+      "title": "Trey Research Python",
+      "shortDescription": "This sample demonstrates a declarative agent with an API plugin backed by Python Azure Functions for information about consultants and projects.",
+      "language": "Python",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-trey-research-python",
+      "authors": [
+        "Bob German",
+        "Jegadeesh-MSFT",
+        "Ajay Jadhav"
+      ],
+      "last_verified": "2026-07-20"
+    },
+    {
+      "slug": "cea-techpulse-js",
+      "title": "TechPulse - Custom Engine Agent for Real-Time Technology News",
+      "shortDescription": "An intelligent tech news companion powered by Microsoft 365 Agents SDK and Model Context Protocol (MCP)",
+      "language": "TypeScript, JavaScript",
+      "has_python": false,
+      "has_mcp": true,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": true,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/cea-techpulse-js",
+      "authors": [
+        "Ajay Jadhav"
+      ],
+      "last_verified": "2025-10-16"
+    },
+    {
+      "slug": "da-adaptive-card-dialog-js",
+      "title": "Adaptive Card dialog",
+      "shortDescription": "A declarative agent demonstrating how to open dialog boxes from Adaptive Cards in Microsoft 365 Copilot",
+      "language": "JavaScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-adaptive-card-dialog-js",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-01-06"
+    },
+    {
+      "slug": "da-adaptive-card-inline-edit-js",
+      "title": "Adaptive Card Inline Edit",
+      "shortDescription": "A declarative agent demonstrating inline editing of Adaptive Card responses in Microsoft 365 Copilot",
+      "language": "JavaScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-adaptive-card-inline-edit-js",
+      "authors": [
+        "Harikrishnan"
+      ],
+      "last_verified": "2026-01-20"
+    },
+    {
+      "slug": "da-environmentSustainability",
+      "title": "ESA, The Environment Sustainability Agent using Microsoft 365 Copilot",
+      "shortDescription": "This sample showcases how to build a declarative agent for Microsoft 365 Copilot connected to a SharePoint site as knowledge base, named ESA, the Environment Sustainability Agent. ESA is an intelligent assistant developed to assist organizations in monitoring and optimizing their environmental impact.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-environmentSustainability",
+      "authors": [
+        "Rabia Williams"
+      ],
+      "last_verified": "2024-10-22"
+    },
+    {
+      "slug": "da-PnPScriptSamplesAgent",
+      "title": "PnP Script Samples Agent",
+      "shortDescription": "Agent for Copilot for Microsoft 365, is designed to assist users with PowerShell scripts related to PnP Script Samples.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PnPScriptSamplesAgent",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-08-07"
+    },
+    {
+      "slug": "da-repairs-oauth-js",
+      "title": "Declarative for Microsoft 365 Copilot with an API plugin connected to an API secured with OAuth",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to an API secured with OAuth. The project contains an Azure Function that serves as the API and uses the built-in Azure App Service authentication and authorization capabilities (also referred to as Easy Auth) to secure access to APIs.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-repairs-oauth-js",
+      "authors": [
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2024-10-11"
+    },
+    {
+      "slug": "da-repairs-oauth-validated-js",
+      "title": "Declarative Agent with an API plugin that secured by Entra ID that validates its own tokens",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to an API secured with OAuth. The project contains an Azure Function that validates tokens using an open source library.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-repairs-oauth-validated-js",
+      "authors": [
+        "Bob German",
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2024-10-11"
+    },
+    {
+      "slug": "da-ristorante-api-js",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an anonymous API. The project contains an Azure Function that serves as the API.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-js",
+      "authors": [
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2024-10-17"
+    },
+    {
+      "slug": "da-snowwizard-js",
+      "title": "Copilot Snow Wizard",
+      "shortDescription": "M365 Declarative Copilot that interfaces with ServiceNow to list and create incidents.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-snowwizard-js",
+      "authors": [
+        "Cristiano Goncalves",
+        "Luis Demetrio"
+      ],
+      "last_verified": "2024-10-11"
+    },
+    {
+      "slug": "da-sp-agents-finder",
+      "title": "SharePoint Agents Finder declarative agent",
+      "shortDescription": "SharePoint Agents Finder uses the Microsoft Graph API as a Copilot plugin in a declarative agent, leveraging the Microsoft Graph Search API /search/query endpoint to retrieve information about SharePoint Agents and event any file in Microsoft 365.",
+      "language": "English",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-sp-agents-finder",
+      "authors": [
+        "Mohammad Amer"
+      ],
+      "last_verified": "2025-06-30"
+    },
+    {
+      "slug": "da-trey-research-auth-js",
+      "title": "Trey Research TS Auth",
+      "shortDescription": "This sample demonstrates how to create an agent that interacts with a protected consulting API to provide information about consultants and projects.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-trey-research-auth-js",
+      "authors": [
+        "Bob German",
+        "Garry Trinder"
+      ],
+      "last_verified": "2025-06-16"
+    },
+    {
+      "slug": "da-typespec-appinsights",
+      "title": "Monitor your Copilot declarative agents using TypeSpec and Application Insights",
+      "shortDescription": "Integrate Azure Application Insights into Microsoft 365 Copilot declarative agents using TypeSpec, API plugins, and a Logic App.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-appinsights",
+      "authors": [
+        "Franck Cornu"
+      ],
+      "last_verified": "2025-08-12"
+    },
+    {
+      "slug": "da-typespec-AzureAISearch_MsGraph-volunteeringapp",
+      "title": "Finding and apply for volunteer opportunities using Microsoft 365 Copilot with SharePoint List and Azure Ai Search - No code!",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec that allows you to find and apply for volunteer opportunities using Microsoft 365 Copilot with SharePoint List and Azure Ai Search integration and authentication.",
+      "language": "No",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-volunteeringapp",
+      "authors": [
+        "Reshmee Auckloo",
+        "Lee Ford"
+      ],
+      "last_verified": "2025-05-02"
+    },
+    {
+      "slug": "da-typespec-azureopenai",
+      "title": "Azure Open AI Agent using TypeSpec for Microsoft 365 Copilot",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that allows to connect to Azure Open AI API as an API plugin to send queries.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-azureopenai",
+      "authors": [
+        "Reshmee"
+      ],
+      "last_verified": "2025-09-12"
+    },
+    {
+      "slug": "da-typespec-github",
+      "title": "GitHub Issues Agent using TypeSpec for Microsoft 365 Copilot",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that allows you ground responses in WebSearch, use CodeInterpreter and use the GitHub API as an API plugin to retrieve issues.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-github",
+      "authors": [
+        "Sébastien Levert"
+      ],
+      "last_verified": "2025-05-16"
+    },
+    {
+      "slug": "da-typespec-powerautomate",
+      "title": "Invoking Power Automate Agent using TypeSpec for Microsoft 365 Copilot",
+      "shortDescription": "A declarative agent that invokes a Power Automate flow using OAuth 2 and TypeSpec.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-powerautomate",
+      "authors": [
+        "Reshmee Auckloo"
+      ],
+      "last_verified": "2026-05-05"
+    },
+    {
+      "slug": "da-typespec-repairs",
+      "title": "Manage repairs using Microsoft 365 Copilot",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that allows you to read, create, update and delete items from a Repairs system. The agent uses an API plugin to connect to an anonymous API.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-repairs",
+      "authors": [
+        "Sébastien Levert"
+      ],
+      "last_verified": "2025-05-13"
+    },
+    {
+      "slug": "da-typespec-repairs-apikey",
+      "title": "Manage repairs using Microsoft 365 Copilot",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that allows you to read, create, update and delete items from a Repairs system. The agent uses an API plugin to connect to an API-key protected API.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-repairs-apikey",
+      "authors": [
+        "Sébastien Levert"
+      ],
+      "last_verified": "2025-05-13"
+    },
+    {
+      "slug": "da-typespec-repairs-oauth",
+      "title": "Manage repairs using Microsoft 365 Copilot using OAuth 2.0 authentication",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that allows you to read, create, update and delete items from a Repairs system. The agent uses an API plugin to connect to an OAuth protected API. This sample is connecting to an already configured API.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-repairs-oauth",
+      "authors": [
+        "Sébastien Levert"
+      ],
+      "last_verified": "2025-05-13"
+    },
+    {
+      "slug": "da-typespec-tech-support",
+      "title": "Tech Support agent using TypeSpec for Microsoft 365 Copilot",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that allows you ground responses in WebSearch, SharePoint and Copilot connectors",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-repairs-oauth",
+      "authors": [
+        "Sébastien Levert"
+      ],
+      "last_verified": "2025-05-16"
+    },
+    {
+      "slug": "da-typespec-todo",
+      "title": "Tasks Agent using TypeSpec for Microsoft 365 Copilot that connects to the Microsoft Graph APIs",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot using TypeSpec for Microsoft 365 Copilot that connects to the Tasks endpoints of the Microsoft Graph API through an API plugin.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-typespec-todo",
+      "authors": [
+        "Sébastien Levert"
+      ],
+      "last_verified": "2025-05-16"
+    },
+    {
+      "slug": "da-typespec-trey-research",
+      "title": "Trey Research TypeSpec",
+      "shortDescription": "This sample demonstrates how to create an agent that interacts with a consulting API to provide information about consultants and projects.",
+      "language": "TypeSpec",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/pnp-copilot-pro-dev-samples/tree/main/samples/da-typespec-trey-research",
+      "authors": [
+        "Bob German",
+        "Rabia Williams"
+      ],
+      "last_verified": "2025-06-16"
+    },
+    {
+      "slug": "cea-techPulse-csharp",
+      "title": "TechPulse - Custom Engine Agent for Real-Time Technology News (C#)",
+      "shortDescription": "An intelligent tech news companion powered by Microsoft 365 Agents SDK and Semantic Kernel",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": true,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/cea-techPulse-csharp",
+      "authors": [
+        "Ajay Jadhav"
+      ],
+      "last_verified": "2025-10-16"
+    },
+    {
+      "slug": "cext-trey-research-csharp",
+      "title": "Trey Research C#",
+      "shortDescription": "This sample demonstrates how to create an agent that interacts with a consulting API to provide information about consultants and projects.",
+      "language": "csharp",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/OfficeDev/Microsoft-365-Copilot-Samples/tree/main/samples/cext-trey-research-csharp",
+      "authors": [
+        "Bob German"
+      ],
+      "last_verified": "2025-04-16"
+    },
+    {
+      "slug": "da-adaptive-card-dialog-csharp",
+      "title": "Adaptive Card dialog (C#)",
+      "shortDescription": "A declarative agent demonstrating how to open dialog boxes from Adaptive Cards in Microsoft 365 Copilot, built with C# and .NET 10",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-adaptive-card-dialog-csharp",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-04-15"
+    },
+    {
+      "slug": "da-adaptive-card-inline-edit-csharp",
+      "title": "Adaptive Card Inline Edit",
+      "shortDescription": "A declarative agent demonstrating inline editing of Adaptive Card responses in Microsoft 365 Copilot",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-adaptive-card-inline-edit-csharp",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-01-20"
+    },
+    {
+      "slug": "da-azure-devops-wiki",
+      "title": "Azure DevOps Wiki Assistant",
+      "shortDescription": "A read-only declarative agent that answers questions from your Azure DevOps Wiki with citations, and says when an answer isn't in the wiki.",
+      "language": "TypeSpec",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-azure-devops-wiki",
+      "authors": [
+        "Ejaz Hussain"
+      ],
+      "last_verified": "2026-08-22"
+    },
+    {
+      "slug": "da-azureopenai",
+      "title": "Call chat completions from Azure Open AI - No code!",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to call Azure Open AI endpoint without any code.",
+      "language": "No",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-azureopenai",
+      "authors": [
+        "Reshmee Auckloo"
+      ],
+      "last_verified": "2025-05-10"
+    },
+    {
+      "slug": "da-BlogPostHelper",
+      "title": "Blog Post Helper Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "Blog post helper declarative agent to help in the creation process.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-BlogPostHelper",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-01-06"
+    },
+    {
+      "slug": "da-CanvasStudent",
+      "title": "Canvas Student",
+      "shortDescription": "Canvas Student is a learning assistant to help you interact with your Canvas LMS. This agent sample enables learners to interact with their courses using Microsoft 365 Copilot or Copilot Chat. Canvas Student empowers students to search through course content, generate ideas for learning, and improve the overall learning experience.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-CanvasStudent",
+      "authors": [
+        "Juliano Menegazzo",
+        "Ayron Johnson"
+      ],
+      "last_verified": "2025-06-23"
+    },
+    {
+      "slug": "da-CanvasTeacher",
+      "title": "Canvas Teacher",
+      "shortDescription": "Canvas Teacher is a teaching assistant to help you interact with your Canvas LMS. This agent sample enables educators to interact with their courses using Microsoft 365 Copilot or Copilot Chat. Canvas Teacher empowers educators to plan their courses more effectively, giving them access to information in their courses, modules, assignments, pages, discussions, and announcements.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-CanvasTeacher",
+      "authors": [
+        "Juliano Menegazzo",
+        "Ayron Johnson"
+      ],
+      "last_verified": "2025-06-12"
+    },
+    {
+      "slug": "da-CareerCoach",
+      "title": "Career Coach Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Career Coach shared as a sample",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-CareerCoach",
+      "authors": [
+        "Marcus Castro"
+      ],
+      "last_verified": "2024-10-04"
+    },
+    {
+      "slug": "da-CLIForM365-helper",
+      "title": "CLI for M365 Helper",
+      "shortDescription": "This declarative helper helps users discover relevant CLI for Microsoft 365 commands from official documentation",
+      "language": "Json",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-CLIForM365-helper",
+      "authors": [
+        "Saurabh Tripathi"
+      ],
+      "last_verified": "2025-08-06"
+    },
+    {
+      "slug": "da-community-samples-agent",
+      "title": "Microsoft 365 Community Sample Agent",
+      "shortDescription": "Agent that connects to the Sample Solution Gallery APIs, using MCP to allow users to find samples within an agent.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-community-samples-agent",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-12-07"
+    },
+    {
+      "slug": "da-DocFinder",
+      "title": "Document Finder Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Document Finder shared as a sample",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-DocFinder",
+      "authors": [
+        "Jeremy Thake"
+      ],
+      "last_verified": "2024-10-04"
+    },
+    {
+      "slug": "da-dynamics365-advisor",
+      "title": "Dynamics 365 Advisor",
+      "shortDescription": "Expert declarative agent for Dynamics 365 CRM, Power Platform, and Copilot solutions guidance",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-dynamics365-advisor",
+      "authors": [
+        "Muhammad Shahzad Shafique"
+      ],
+      "last_verified": "2026-04-28"
+    },
+    {
+      "slug": "da-executive-helper",
+      "title": "Executive Helper - Meeting preparation with executive bios",
+      "shortDescription": "A declarative agent that automates meeting preparation by generating comprehensive executive bios with career insights and rapport-building questions.",
+      "language": "Declarative Agent",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-executive-helper",
+      "authors": [
+        "Microsoft 365 & Power Platform Community"
+      ],
+      "last_verified": "2026-03-02"
+    },
+    {
+      "slug": "da-foodbank-friend",
+      "title": "Foodbank Friend",
+      "shortDescription": "A declarative agent that helps users in the UK find local food banks, see what items they need, and schedule volunteer donation visits.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-foodbank-friend",
+      "authors": [
+        "Lee Ford"
+      ],
+      "last_verified": "2026-03-25"
+    },
+    {
+      "slug": "da-geolocator-game",
+      "title": "Geo Locator Game",
+      "shortDescription": "This sample demonstrates how to create a Geo Locator Game declarative agent using Microsoft 365 Copilot.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-geolocator-game",
+      "authors": [
+        "Ayca Bas",
+        "Garry Trinder"
+      ],
+      "last_verified": "2025-06-10"
+    },
+    {
+      "slug": "da-HRHelpdesk",
+      "title": "HR Heldpdesk Declarative Agent",
+      "shortDescription": "HR Helpdesk is a template Declarative Agent designed to help employees troubleshoot their issues using insights from ServiceNow KB, and if not successful create a case in the right Centre of Excellence/table without much burden on the end user.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-HRHelpdesk",
+      "authors": [
+        "Sébastien Levert",
+        "Akhil Sai Valluri",
+        "Garry Trinder"
+      ],
+      "last_verified": "2025-10-14"
+    },
+    {
+      "slug": "da-IdeaCoach",
+      "title": "Idea Coach Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Idea Coach shared as a sample",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-IdeaCoach",
+      "authors": [
+        "Eric Scherlinger"
+      ],
+      "last_verified": "2024-10-04"
+    },
+    {
+      "slug": "da-ITHelpdesk",
+      "title": "IT Helpdesk Declarative Agent",
+      "shortDescription": "IT Helpdesk Agent is a Declarative Agent designed to assist employees with IT issues through (a) guided, conversational troubleshooting, (b) outage detection, and ticket creation for escalation – powered through ServiceNow offerings (Knowledge, Catalogue and Tickets).",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ITHelpdesk",
+      "authors": [
+        "Sébastien Levert",
+        "Akhil Sai Valluri",
+        "Garry Trinder"
+      ],
+      "last_verified": "2025-10-14"
+    },
+    {
+      "slug": "da-LearningCoach",
+      "title": "Learning Coach Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Learning Coach shared as a sample",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-LearningCoach",
+      "authors": [
+        "Julie Chudakova"
+      ],
+      "last_verified": "2024-10-04"
+    },
+    {
+      "slug": "da-m365-roadmap-tracker",
+      "title": "The M365 Roadmap Features Tracker agent shows how users can easily stay up to date with the latest Microsoft 365 roadmap features.",
+      "shortDescription": "The M365 Roadmap Features Tracker agent shows how users can easily stay up to date with the latest Microsoft 365 roadmap features. It integrates a Microsoft Graph Connector to monitor and deliver the latest updates, offering a hands-free solution for staying informed.",
+      "language": "English",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-m365-roadmap-tracker",
+      "authors": [
+        "Mohammad Amer"
+      ],
+      "last_verified": "2025-04-09"
+    },
+    {
+      "slug": "da-microsoftdocssearchagent",
+      "title": "Microsoft Learn Search Agent",
+      "shortDescription": "An agent that helps users search and retrieve content from Microsoft Learn.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-microsoftdocssearchagent",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-12-15"
+    },
+    {
+      "slug": "da-MyAdvancedCommsBuddy",
+      "title": "My Advanced Communication Buddy - Declarative Agent with API Plugin for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Career Coach shared as a sample",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-MyAdvancedCommsBuddy",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-03-08"
+    },
+    {
+      "slug": "da-MyCommsBuddy",
+      "title": "My Communication Buddy",
+      "shortDescription": "Declarative Agent designed to assist user in creating corporate communications",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-MyCommsBuddy",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-05-19"
+    },
+    {
+      "slug": "da-PMSpecReviewer",
+      "title": "PM Spec Reviewer",
+      "shortDescription": "A Microsoft Teams app that helps Product Managers review product specifications using AI assistance.",
+      "language": "Json",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PMSpecReviewer",
+      "authors": [
+        "Sid Mathur"
+      ],
+      "last_verified": "2025-04-22"
+    },
+    {
+      "slug": "da-PMSpecWriter",
+      "title": "PM Spec Writer",
+      "shortDescription": "A Microsoft Teams app that helps Product Managers write and manage product specifications using AI assistance.",
+      "language": "Json",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PMSpecWriter",
+      "authors": [
+        "Sid Mathur"
+      ],
+      "last_verified": "2025-04-22"
+    },
+    {
+      "slug": "da-pnpassistant",
+      "title": "Declarative Agent - PnP Controls Assistant",
+      "shortDescription": "This declarative agent is designed to assist users in finding more information about the PnP reusable React controls.",
+      "language": "Json",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-pnpassistant",
+      "authors": [
+        "Guido Zambarda"
+      ],
+      "last_verified": "2025-05-18"
+    },
+    {
+      "slug": "da-PnPPowerShell-assistant",
+      "title": "PnP PowerShell Assistant Agent",
+      "shortDescription": "This declarative agent, named PnP PowerShell Assistant helps users creating PnP PowerShell cmdlets",
+      "language": "Json",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PnPPowerShell-assistant",
+      "authors": [
+        "Aimery Thomas"
+      ],
+      "last_verified": "2025-05-30"
+    },
+    {
+      "slug": "da-PositivityAgent",
+      "title": "Positivity Agent",
+      "shortDescription": "An agent designed to premote positivity, motivation, and confidence-building support to users.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PositivityAgent",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2025-05-20"
+    },
+    {
+      "slug": "da-PostPilotAgent",
+      "title": "Agent PostPilot",
+      "shortDescription": "Agent helps write LinkedIn post to announce Prompt of the week",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PostPilotAgent",
+      "authors": [
+        "Rabia Williams"
+      ],
+      "last_verified": "2024-11-12"
+    },
+    {
+      "slug": "da-PresentationAgent",
+      "title": "Presentation Agent for Microsoft 365 Copilot",
+      "shortDescription": "Declarative agent helps users prepare for presentations",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PresentationAgent",
+      "authors": [
+        "Jeremy Thake"
+      ],
+      "last_verified": "2025-01-28"
+    },
+    {
+      "slug": "da-product-support",
+      "title": "Product support declararative agent",
+      "shortDescription": "This sample demonstrates how to create a product support agent using Microsoft 365 Copilot.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-product-support",
+      "authors": [
+        "Garry Trinder"
+      ],
+      "last_verified": "2025-06-10"
+    },
+    {
+      "slug": "da-PromptCoach",
+      "title": "Prompt Coach Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Prompt Coach shared as a sample",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-PromptCoach",
+      "authors": [
+        "Marcus Castro"
+      ],
+      "last_verified": "2024-10-04"
+    },
+    {
+      "slug": "da-qna-graphapi-plugin",
+      "title": "Graph QnA agent for Microsoft 365 Copilot",
+      "shortDescription": "Copilot declarative agent makes direct calls to Microsoft Graph",
+      "language": "English",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/pnp-copilot-pro-dev-da-qna-graphapi-plugin",
+      "authors": [
+        "Franck Cornu"
+      ],
+      "last_verified": "2025-01-16"
+    },
+    {
+      "slug": "da-repairs-oauth-csharp",
+      "title": "Declarative for Microsoft 365 Copilot with an API plugin connected to an API secured with OAuth",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to an API secured with OAuth. The project contains an Azure Function that serves as the API and uses the built-in Azure App Service authentication and authorization capabilities (also referred to as Easy Auth) to secure access to APIs.",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-repairs-oauth-csharp",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-05-21"
+    },
+    {
+      "slug": "da-repairs-oauth-validated-csharp",
+      "title": "Declarative Agent with OAuth-secured API Plugin (C#)",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to an API secured with OAuth. The project contains a C# Azure Function that validates Entra ID tokens.",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-repairs-oauth-validated-csharp",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-05-15"
+    },
+    {
+      "slug": "da-resolvemate-api",
+      "title": "Resolve Mate ticketing system agent",
+      "shortDescription": "Demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to manage customer support tickets efficiently. .",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-BlogPostHelper",
+      "authors": [
+        "Ejaz Hussain"
+      ],
+      "last_verified": "2025-02-22"
+    },
+    {
+      "slug": "da-resource-allocation",
+      "title": "Resource Allocation Assistant",
+      "shortDescription": "Resource Allocation Assistant is a declarative AI Agent that helps managers optimize team workloads and balance resource allocation effectively.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-resource-allocation",
+      "authors": [
+        "Valeras Narbutas"
+      ],
+      "last_verified": "2025-03-05"
+    },
+    {
+      "slug": "da-ristorante-api-csharp",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot (C#)",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an anonymous API built with C# Azure Functions (.NET 10).",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-csharp",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2026-05-05"
+    },
+    {
+      "slug": "da-ristorante-api-devproxy",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot and Dev Proxy",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an anonymous API. Dev Proxy is used to simulate the API.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-devproxy",
+      "authors": [
+        "Garry Trinder",
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2026-06-16"
+    },
+    {
+      "slug": "da-ristorante-api-devproxy-apikey",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot, Dev Proxy and API key authentication",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an API secured with an API key. Dev Proxy is used to simulate the API.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-devproxy-apikey",
+      "authors": [
+        "Garry Trinder",
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2026-06-16"
+    },
+    {
+      "slug": "da-ristorante-api-devproxy-entra-sso",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot, Dev Proxy and Entra ID SSO authentication",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an API secured with Microsoft Entra ID SSO. Dev Proxy is used to simulate the API.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-devproxy-entra-sso",
+      "authors": [
+        "Garry Trinder",
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2026-06-16"
+    },
+    {
+      "slug": "da-ristorante-api-devproxy-oauth",
+      "title": "Browse the menu and place an order at a local Italian restaurant using Microsoft 365 Copilot, Dev Proxy and OAuth authentication",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to browse a menu of a local Italian restaurant and place an order. The agent uses an API plugin to connect to an API secured with OAuth. Dev Proxy is used to simulate the API.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-ristorante-api-devproxy-oauth",
+      "authors": [
+        "Garry Trinder",
+        "Waldek Mastykarz"
+      ],
+      "last_verified": "2026-06-16"
+    },
+    {
+      "slug": "da-RubberDuck",
+      "title": "Rubber Duck Debugging Assistant",
+      "shortDescription": "AI-powered debugging companion for rubber duck debugging methodology",
+      "language": "N/A",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-RubberDuck",
+      "authors": [
+        "Guido Zambarda"
+      ],
+      "last_verified": "2026-04-16"
+    },
+    {
+      "slug": "da-SalesGenie",
+      "title": "Sales Genie Declarative Agent",
+      "shortDescription": "Sales Genie is a Declarative Agent designed to help sales executives get instant, actionable insights from their Salesforce CRM, Microsoft 365, and the web — all via natural language. Whether you're preparing for an upcoming customer meeting, reviewing your opportunity pipeline, or logging call notes into Salesforce, Sales Genie acts as a smart assistant that streamlines your daily sales activities. It showcases complex workflows directly using instructions.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-SalesGenie",
+      "authors": [
+        "Sébastien Levert",
+        "Akhil Sai Valluri"
+      ],
+      "last_verified": "2025-07-09"
+    },
+    {
+      "slug": "da-sharepoint-data-manager",
+      "title": "Data Manager - Declarative Agent for SharePoint",
+      "shortDescription": "A declarative agent that helps users manage and organize SharePoint and OneDrive content with document search, organization guidance, and access to official Microsoft documentation via MCP.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": true,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-sharepoint-data-manager",
+      "authors": [
+        "Kateryna Turuntseva"
+      ],
+      "last_verified": "2025-05-20"
+    },
+    {
+      "slug": "da-smart-router-multiagent",
+      "title": "Smart Router - Multi-agent orchestration for sales teams",
+      "shortDescription": "An orchestrator declarative agent that detects intent and routes sales requests to one of six specialised worker agents.",
+      "language": "Declarative Agent",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-smart-router-multiagent",
+      "authors": [
+        "Keshav Keshari"
+      ],
+      "last_verified": "2026-08-24"
+    },
+    {
+      "slug": "da-snowwizard-cs",
+      "title": "Copilot Snow Wizard (C#)",
+      "shortDescription": "M365 Declarative Copilot that interfaces with ServiceNow to list and create incidents using C# Azure Functions",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-snowwizard-cs",
+      "authors": [
+        "Cristiano Goncalves",
+        "Luis Demetrio"
+      ],
+      "last_verified": "2024-10-11"
+    },
+    {
+      "slug": "da-teacher",
+      "title": "Declarative Agent The Simple Teacher for Microsoft 365 Copilot Sample",
+      "shortDescription": "The declarative agent The Simple Teacher acts as a friendly, patient, and humorous mentor for students aged 16 to 20, explaining technical concepts in simple, relatable language.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-teacher",
+      "authors": [
+        "Peter Paul Kirschner"
+      ],
+      "last_verified": "2025-05-15"
+    },
+    {
+      "slug": "da-todo-tasks-graphapi-plugin",
+      "title": "Retrieve and create my ToDo tasks - No code!",
+      "shortDescription": "This sample demonstrates how to retrieve and create my ToDo tasks.",
+      "language": "No",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-todo-tasks-graphapi-plugin",
+      "authors": [
+        "Reshmee Auckloo"
+      ],
+      "last_verified": "2025-05-18"
+    },
+    {
+      "slug": "da-trey-research",
+      "title": "Trey Research TypeScript",
+      "shortDescription": "This sample demonstrates how to create an agent that interacts with a consulting API to provide information about consultants and projects.",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/pnp-copilot-pro-dev-samples/tree/main/samples/da-trey-research",
+      "authors": [
+        "Bob German",
+        "Garry Trinder"
+      ],
+      "last_verified": "2025-06-16"
+    },
+    {
+      "slug": "da-trey-research-auth-csharp",
+      "title": "Trey Research C# Auth",
+      "shortDescription": "This sample demonstrates how to create an agent that interacts with a protected consulting API built with C# Azure Functions to provide information about consultants and projects.",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-trey-research-auth-csharp",
+      "authors": [
+        "Yugal Pradhan"
+      ],
+      "last_verified": "2025-06-16"
+    },
+    {
+      "slug": "da-trey-research-cs",
+      "title": "Trey Research C#",
+      "shortDescription": "This sample demonstrates how to create an agent that interacts with a consulting API (C# Azure Functions) to provide information about consultants and projects.",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-trey-research-cs",
+      "authors": [
+        "Bob German",
+        "Garry Trinder"
+      ],
+      "last_verified": "2026-06-04"
+    },
+    {
+      "slug": "da-visual-mind-agent",
+      "title": "Visual Mind agent Visualizer Assistant",
+      "shortDescription": "The Visual Mind agent is a Visualizer Assistant that will help the user with tasks related to creating clear, structured, and engaging visuals using Mermaid.js code.",
+      "language": "English",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-visual-mind-agent",
+      "authors": [
+        "Mohammad Amer"
+      ],
+      "last_verified": "2025-05-09"
+    },
+    {
+      "slug": "da-volunteeringapp",
+      "title": "Finding and apply for volunteer opportunities using Microsoft 365 Copilot with SharePoint List and Azure Ai Search - No code!",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that allows you to find and apply for volunteer opportunities using Microsoft 365 Copilot with SharePoint List and Azure Ai Search integration and authentication.",
+      "language": "No",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": true,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-volunteeringapp",
+      "authors": [
+        "Reshmee Auckloo",
+        "Lee Ford"
+      ],
+      "last_verified": "2025-05-02"
+    },
+    {
+      "slug": "da-WritingCoach",
+      "title": "Writing Coach Declarative Agent for Microsoft 365 Copilot Sample",
+      "shortDescription": "First Party Declarative Agent Writing Coach shared as a sample",
+      "language": "TypeScript",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-WritingCoach",
+      "authors": [
+        "Phi-Lay NGUYEN"
+      ],
+      "last_verified": "2024-10-04"
+    },
+    {
+      "slug": "da-XBoxGameMaster",
+      "title": "Declarative Agent with an API plugin that secured by Entra ID that validates its own tokens",
+      "shortDescription": "This sample demonstrates how to build a declarative agent for Microsoft 365 Copilot that answers questions about repairs. The agent uses an API plugin to connect to an API secured with OAuth. The project contains an Azure Function that validates tokens using an open source library.",
+      "language": "JSON",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": true,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/da-xboxgamemaster",
+      "authors": [
+        "Bob German"
+      ],
+      "last_verified": "2025-01-09"
+    },
+    {
+      "slug": "mcp-cs-customers-secure-server",
+      "title": "Secure Customers MCP Server with C# and ASP.NET Core",
+      "shortDescription": "This sample demonstrates how to build a secure Model Context Protocol (MCP) server in C# using ASP.NET Core, Microsoft Identity Web authentication, scoped authorization, and customer data tools.",
+      "language": "C#",
+      "has_python": false,
+      "has_mcp": true,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcp-cs-customers-secure-server",
+      "authors": [
+        "Paolo Pialorsi"
+      ],
+      "last_verified": "2026-05-25"
+    },
+    {
+      "slug": "mcs-BlogPostHelper",
+      "title": "Blog Post Helper",
+      "shortDescription": "A Copilot Studio agent that assists in creating and managing blog posts.",
+      "language": "None",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-BlogPostHelper",
+      "authors": [
+        "Paul Bullock"
+      ],
+      "last_verified": "2026-02-14"
+    },
+    {
+      "slug": "mcs-EduCoach",
+      "title": "EduCoach – Academic Advising Agent",
+      "shortDescription": "A Microsoft Copilot Studio agent that helps university students with course search, prerequisite checks, enrollment, course recommendations, graduation audits, and waitlist notifications.",
+      "language": "N/A",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-EduCoach",
+      "authors": [
+        "Lovy Jain"
+      ],
+      "last_verified": "2026-06-15"
+    },
+    {
+      "slug": "mcs-finance-statement-agent",
+      "title": "Finance Statement Agent",
+      "shortDescription": "A Copilot Studio agent that extracts financial statements from uploaded PDFs and generates an Excel workbook.",
+      "language": "Python, TypeScript",
+      "has_python": true,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-finance-statement-agent",
+      "authors": [
+        "Shaji Sivaraman"
+      ],
+      "last_verified": "2026-04-30"
+    },
+    {
+      "slug": "mcs-MakerSupportAssistant",
+      "title": "Maker Support Assistant",
+      "shortDescription": "A Copilot Studio agent that answers Power Platform questions from Microsoft Learn, checks the user's own environments and flows, and logs support requests.",
+      "language": "Other",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-MakerSupportAssistant",
+      "authors": [
+        "Josh Bray"
+      ],
+      "last_verified": "2026-10-01"
+    },
+    {
+      "slug": "mcs-policy-agent-cea",
+      "title": "Policy Agent (Custom Engine Agent with Salesforce escalation) for Copilot Studio",
+      "shortDescription": "A Custom Engine Agent in Copilot Studio that answers policy questions from SharePoint and escalates detailed clause-level requests to Salesforce via an Agent Flow.",
+      "language": "None",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": true,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-policy-agent-cea",
+      "authors": [
+        "Keshav"
+      ],
+      "last_verified": "2026-06-25"
+    },
+    {
+      "slug": "mcs-policy-agent-da",
+      "title": "Policy Agent (Declarative Agent) for Copilot Studio",
+      "shortDescription": "A SharePoint-grounded Declarative Agent built in Copilot Studio that gives employees quick, summary-level answers to HR, IT and Finance policy questions.",
+      "language": "None",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-policy-agent-da",
+      "authors": [
+        "Keshav"
+      ],
+      "last_verified": "2026-06-25"
+    },
+    {
+      "slug": "mcs-policy-agent-topics",
+      "title": "Policy Agent (Topic-Based Grounding) for Copilot Studio",
+      "shortDescription": "A Custom Engine Agent in Copilot Studio that maps each policy domain (HR, Finance, IT, Legal, Operations) to its own SharePoint folder and topic for deterministic, precise routing.",
+      "language": "None",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": true,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-policy-agent-topics",
+      "authors": [
+        "Keshav"
+      ],
+      "last_verified": "2026-06-25"
+    },
+    {
+      "slug": "mcs-procode-vs-lowcode-comparison",
+      "title": "Pro-Code vs Low-Code Comparison - Multi-agent decision support",
+      "shortDescription": "A Copilot Studio multi-agent orchestrator that triggers a pro-code and a low-code child agent in parallel and merges their analysis into one comparison report.",
+      "language": "Copilot Studio",
+      "has_python": false,
+      "has_mcp": false,
+      "has_api_plugin": false,
+      "is_declarative_agent": false,
+      "is_custom_engine_agent": false,
+      "url": "https://github.com/pnp/copilot-pro-dev-samples/tree/main/samples/mcs-procode-vs-lowcode-comparison",
+      "authors": [
+        "Keshav Keshari"
+      ],
+      "last_verified": "2026-08-24"
+    }
+  ]
+}

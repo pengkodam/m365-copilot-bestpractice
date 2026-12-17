@@ -1,0 +1,920 @@
+{
+  "source_repo": "pnp/copilot-prompts",
+  "upstream_commit": "98526bf",
+  "upstream_license": "MIT",
+  "scanned_total": 170,
+  "imported_count": 114,
+  "skipped_count": 56,
+  "imported": [
+    {
+      "file": "pnp-agent-instructions-ai-use-case-qualifier.md",
+      "sample": "agent-instructions/ai-use-case-qualifier",
+      "app": "declarative-agent",
+      "chars": 7084
+    },
+    {
+      "file": "pnp-agent-instructions-chief-of-staff-agent.md",
+      "sample": "agent-instructions/chief-of-staff-agent",
+      "app": "declarative-agent",
+      "chars": 7727
+    },
+    {
+      "file": "pnp-prompts-copilot-studio-it-helpdesk-triage-agent.md",
+      "sample": "prompts/copilot-studio-it-helpdesk-triage-agent",
+      "app": "copilot-studio-sdk",
+      "chars": 775
+    },
+    {
+      "file": "pnp-prompts-copilot-studio-sales-quote-assistant.md",
+      "sample": "prompts/copilot-studio-sales-quote-assistant",
+      "app": "copilot-studio-sdk",
+      "chars": 836
+    },
+    {
+      "file": "pnp-prompts-hr-generate-job-description.md",
+      "sample": "prompts/hr-generate-job-description",
+      "app": "copilot-chat-work",
+      "chars": 204
+    },
+    {
+      "file": "pnp-prompts-m365-7-day-inbox-review-action-framework.md",
+      "sample": "prompts/m365-7-day-inbox-review-action-framework",
+      "app": "outlook",
+      "chars": 2988
+    },
+    {
+      "file": "pnp-prompts-m365-7-day-sent-review-and-remind-action.md",
+      "sample": "prompts/m365-7-day-sent-review-and-remind-action",
+      "app": "outlook",
+      "chars": 4394
+    },
+    {
+      "file": "pnp-prompts-m365-action-plan-meeting-minutes-prompt.md",
+      "sample": "prompts/m365-action-plan-meeting-minutes-prompt",
+      "app": "teams",
+      "chars": 343
+    },
+    {
+      "file": "pnp-prompts-m365-actionable-meeting-summary.md",
+      "sample": "prompts/m365-actionable-meeting-summary",
+      "app": "teams",
+      "chars": 446
+    },
+    {
+      "file": "pnp-prompts-m365-ai-automation-opportunity-finder.md",
+      "sample": "prompts/m365-ai-automation-opportunity-finder",
+      "app": "copilot-chat-work",
+      "chars": 1776
+    },
+    {
+      "file": "pnp-prompts-m365-ai-code-review-feedback.md",
+      "sample": "prompts/m365-ai-code-review-feedback",
+      "app": "copilot-chat-work",
+      "chars": 502
+    },
+    {
+      "file": "pnp-prompts-m365-analyze-my-week.md",
+      "sample": "prompts/m365-analyze-my-week",
+      "app": "copilot-chat-work",
+      "chars": 270
+    },
+    {
+      "file": "pnp-prompts-m365-annual-appraisal-data-generator-prompt.md",
+      "sample": "prompts/m365-annual-appraisal-data-generator-prompt",
+      "app": "copilot-chat-work",
+      "chars": 944
+    },
+    {
+      "file": "pnp-prompts-m365-asp-dot-net-core-mvc-prompt.md",
+      "sample": "prompts/m365-asp-dot-net-core-mvc-prompt",
+      "app": "copilot-chat-work",
+      "chars": 803
+    },
+    {
+      "file": "pnp-prompts-m365-azure-devops-pipeline-prompt.md",
+      "sample": "prompts/m365-azure-devops-pipeline-prompt",
+      "app": "copilot-chat-work",
+      "chars": 1257
+    },
+    {
+      "file": "pnp-prompts-m365-blocker-finder.md",
+      "sample": "prompts/m365-blocker-finder",
+      "app": "copilot-chat-work",
+      "chars": 1047
+    },
+    {
+      "file": "pnp-prompts-m365-calendar-upcoming-week.md",
+      "sample": "prompts/m365-calendar-upcoming-week",
+      "app": "copilot-chat-work",
+      "chars": 1158
+    },
+    {
+      "file": "pnp-prompts-m365-change-impacts.md",
+      "sample": "prompts/m365-change-impacts",
+      "app": "teams",
+      "chars": 1055
+    },
+    {
+      "file": "pnp-prompts-m365-clean-ai-writing-prompt.md",
+      "sample": "prompts/m365-clean-ai-writing-prompt",
+      "app": "copilot-chat-work",
+      "chars": 5483
+    },
+    {
+      "file": "pnp-prompts-m365-communication-balance-analyzer-prompt.md",
+      "sample": "prompts/m365-communication-balance-analyzer-prompt",
+      "app": "copilot-chat-work",
+      "chars": 144
+    },
+    {
+      "file": "pnp-prompts-m365-competitor-analysis-report.md",
+      "sample": "prompts/m365-competitor-analysis-report",
+      "app": "copilot-chat-work",
+      "chars": 1271
+    },
+    {
+      "file": "pnp-prompts-m365-compliance-checklist.md",
+      "sample": "prompts/m365-compliance-checklist",
+      "app": "copilot-chat-work",
+      "chars": 273
+    },
+    {
+      "file": "pnp-prompts-m365-compliance-review-minutes-prompt.md",
+      "sample": "prompts/m365-compliance-review-minutes-prompt",
+      "app": "copilot-chat-work",
+      "chars": 448
+    },
+    {
+      "file": "pnp-prompts-m365-content-based-permission-recommendations.md",
+      "sample": "prompts/m365-content-based-permission-recommendations",
+      "app": "teams",
+      "chars": 275
+    },
+    {
+      "file": "pnp-prompts-m365-copilot-as-a-professional-executive-assistant.md",
+      "sample": "prompts/m365-copilot-as-a-professional-executive-assistant",
+      "app": "copilot-chat-work",
+      "chars": 767
+    },
+    {
+      "file": "pnp-prompts-m365-copilot-as-an-excel-tutor.md",
+      "sample": "prompts/m365-copilot-as-an-excel-tutor",
+      "app": "excel-python",
+      "chars": 287
+    },
+    {
+      "file": "pnp-prompts-m365-copilot-compare-proposals-on-defined-criteria.md",
+      "sample": "prompts/m365-copilot-compare-proposals-on-defined-criteria",
+      "app": "copilot-chat-work",
+      "chars": 370
+    },
+    {
+      "file": "pnp-prompts-m365-copilot-software-request-tracker.md",
+      "sample": "prompts/m365-copilot-software-request-tracker",
+      "app": "copilot-chat-work",
+      "chars": 1391
+    },
+    {
+      "file": "pnp-prompts-m365-core-teams-virtual-background-prompt.md",
+      "sample": "prompts/m365-core-teams-virtual-background-prompt",
+      "app": "teams",
+      "chars": 710
+    },
+    {
+      "file": "pnp-prompts-m365-create-diagram-mermaid-prompt.md",
+      "sample": "prompts/m365-create-diagram-mermaid-prompt",
+      "app": "copilot-chat-work",
+      "chars": 1684
+    },
+    {
+      "file": "pnp-prompts-m365-decision-log-generator-prompt.md",
+      "sample": "prompts/m365-decision-log-generator-prompt",
+      "app": "copilot-chat-work",
+      "chars": 687
+    },
+    {
+      "file": "pnp-prompts-m365-define-todays-actions.md",
+      "sample": "prompts/m365-define-todays-actions",
+      "app": "copilot-chat-work",
+      "chars": 801
+    },
+    {
+      "file": "pnp-prompts-m365-detailed-agenda-for-upcoming-meeting-prompt.md",
+      "sample": "prompts/m365-detailed-agenda-for-upcoming-meeting-prompt",
+      "app": "teams",
+      "chars": 377
+    },
+    {
+      "file": "pnp-prompts-m365-detect-hidden-automation-business.md",
+      "sample": "prompts/m365-detect-hidden-automation-business",
+      "app": "copilot-chat-work",
+      "chars": 376
+    },
+    {
+      "file": "pnp-prompts-m365-email-ranking.md",
+      "sample": "prompts/m365-email-ranking",
+      "app": "outlook",
+      "chars": 559
+    },
+    {
+      "file": "pnp-prompts-m365-email-sorting.md",
+      "sample": "prompts/m365-email-sorting",
+      "app": "outlook",
+      "chars": 345
+    },
+    {
+      "file": "pnp-prompts-m365-external-stakeholder-meeting-minutes-prompt.md",
+      "sample": "prompts/m365-external-stakeholder-meeting-minutes-prompt",
+      "app": "teams",
+      "chars": 428
+    },
+    {
+      "file": "pnp-prompts-m365-extract-unresolved-issues.md",
+      "sample": "prompts/m365-extract-unresolved-issues",
+      "app": "copilot-chat-work",
+      "chars": 257
+    },
+    {
+      "file": "pnp-prompts-m365-find-emails-from-leaders-prompt.md",
+      "sample": "prompts/m365-find-emails-from-leaders-prompt",
+      "app": "outlook",
+      "chars": 242
+    },
+    {
+      "file": "pnp-prompts-m365-fluency-timing-coach-prompt.md",
+      "sample": "prompts/m365-fluency-timing-coach-prompt",
+      "app": "powerpoint",
+      "chars": 1408
+    },
+    {
+      "file": "pnp-prompts-m365-generate-known-issue-article-from-support-ticket.md",
+      "sample": "prompts/m365-generate-known-issue-article-from-support-ticket",
+      "app": "copilot-chat-work",
+      "chars": 947
+    },
+    {
+      "file": "pnp-prompts-m365-generate-mermaid-diagram.md",
+      "sample": "prompts/m365-generate-mermaid-diagram",
+      "app": "copilot-chat-work",
+      "chars": 493
+    },
+    {
+      "file": "pnp-prompts-m365-generate-pbi-dashboard.md",
+      "sample": "prompts/m365-generate-pbi-dashboard",
+      "app": "copilot-chat-work",
+      "chars": 362
+    },
+    {
+      "file": "pnp-prompts-m365-generate-prompt-for-next-chat.md",
+      "sample": "prompts/m365-generate-prompt-for-next-chat",
+      "app": "copilot-chat-work",
+      "chars": 710
+    },
+    {
+      "file": "pnp-prompts-m365-generate-qr-code.md",
+      "sample": "prompts/m365-generate-qr-code",
+      "app": "copilot-chat-work",
+      "chars": 175
+    },
+    {
+      "file": "pnp-prompts-m365-generate-wordcloud.md",
+      "sample": "prompts/m365-generate-wordcloud",
+      "app": "word",
+      "chars": 611
+    },
+    {
+      "file": "pnp-prompts-m365-generating-teams-meeting-description.md",
+      "sample": "prompts/m365-generating-teams-meeting-description",
+      "app": "teams",
+      "chars": 392
+    },
+    {
+      "file": "pnp-prompts-m365-geo-locator-prompt.md",
+      "sample": "prompts/m365-geo-locator-prompt",
+      "app": "copilot-chat-work",
+      "chars": 1455
+    },
+    {
+      "file": "pnp-prompts-m365-get-technical-interviews-for-past-months.md",
+      "sample": "prompts/m365-get-technical-interviews-for-past-months",
+      "app": "teams",
+      "chars": 210
+    },
+    {
+      "file": "pnp-prompts-m365-last-7-days-recap.md",
+      "sample": "prompts/m365-last-7-days-recap",
+      "app": "copilot-chat-work",
+      "chars": 201
+    },
+    {
+      "file": "pnp-prompts-m365-latest-10-announcements-from-m365-message-center.md",
+      "sample": "prompts/m365-latest-10-announcements-from-m365-message-center",
+      "app": "copilot-chat-work",
+      "chars": 509
+    },
+    {
+      "file": "pnp-prompts-m365-located-unanswered-meeting-prompt.md",
+      "sample": "prompts/m365-located-unanswered-meeting-prompt",
+      "app": "teams",
+      "chars": 179
+    },
+    {
+      "file": "pnp-prompts-m365-mail-overview-vacation.md",
+      "sample": "prompts/m365-mail-overview-vacation",
+      "app": "copilot-chat-work",
+      "chars": 2218
+    },
+    {
+      "file": "pnp-prompts-m365-manage-pending-emails-conversations-prompt.md",
+      "sample": "prompts/m365-manage-pending-emails-conversations-prompt",
+      "app": "outlook",
+      "chars": 261
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-action-items-prompt.md",
+      "sample": "prompts/m365-meeting-action-items-prompt",
+      "app": "teams",
+      "chars": 77
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-conflict-analysis.md",
+      "sample": "prompts/m365-meeting-conflict-analysis",
+      "app": "teams",
+      "chars": 964
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-details-invitee-list.md",
+      "sample": "prompts/m365-meeting-details-invitee-list",
+      "app": "teams",
+      "chars": 302
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-list-invitees-rsvp.md",
+      "sample": "prompts/m365-meeting-list-invitees-rsvp",
+      "app": "teams",
+      "chars": 315
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-minutes-generator.md",
+      "sample": "prompts/m365-meeting-minutes-generator",
+      "app": "teams",
+      "chars": 570
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-slots-options.md",
+      "sample": "prompts/m365-meeting-slots-options",
+      "app": "teams",
+      "chars": 844
+    },
+    {
+      "file": "pnp-prompts-m365-meeting-summary-transcript.md",
+      "sample": "prompts/m365-meeting-summary-transcript",
+      "app": "teams",
+      "chars": 552
+    },
+    {
+      "file": "pnp-prompts-m365-multilanguage-quiz.md",
+      "sample": "prompts/m365-multilanguage-quiz",
+      "app": "copilot-chat-work",
+      "chars": 1026
+    },
+    {
+      "file": "pnp-prompts-m365-my-name-mentioned-prompt.md",
+      "sample": "prompts/m365-my-name-mentioned-prompt",
+      "app": "copilot-chat-work",
+      "chars": 235
+    },
+    {
+      "file": "pnp-prompts-m365-office-script-compare-excel-files-prompt.md",
+      "sample": "prompts/m365-office-script-compare-excel-files-prompt",
+      "app": "excel-python",
+      "chars": 610
+    },
+    {
+      "file": "pnp-prompts-m365-optimize-my-work-schedule.md",
+      "sample": "prompts/m365-optimize-my-work-schedule",
+      "app": "copilot-chat-work",
+      "chars": 432
+    },
+    {
+      "file": "pnp-prompts-m365-outlook-calendar-analytics.md",
+      "sample": "prompts/m365-outlook-calendar-analytics",
+      "app": "outlook",
+      "chars": 416
+    },
+    {
+      "file": "pnp-prompts-m365-outlook-thread-summary.md",
+      "sample": "prompts/m365-outlook-thread-summary",
+      "app": "outlook",
+      "chars": 91
+    },
+    {
+      "file": "pnp-prompts-m365-planning-kickoff-meeting-minutes-prompt.md",
+      "sample": "prompts/m365-planning-kickoff-meeting-minutes-prompt",
+      "app": "teams",
+      "chars": 418
+    },
+    {
+      "file": "pnp-prompts-m365-post-meeting-summary-prompt.md",
+      "sample": "prompts/m365-post-meeting-summary-prompt",
+      "app": "teams",
+      "chars": 103
+    },
+    {
+      "file": "pnp-prompts-m365-power-automate-debugger.md",
+      "sample": "prompts/m365-power-automate-debugger",
+      "app": "copilot-studio-sdk",
+      "chars": 321
+    },
+    {
+      "file": "pnp-prompts-m365-prompt-architect.md",
+      "sample": "prompts/m365-prompt-architect",
+      "app": "copilot-chat-work",
+      "chars": 2429
+    },
+    {
+      "file": "pnp-prompts-m365-promptcoach-cowork-task-and-estimate.md",
+      "sample": "prompts/m365-promptcoach-cowork-task-and-estimate",
+      "app": "pages-notebooks",
+      "chars": 298
+    },
+    {
+      "file": "pnp-prompts-m365-relationship-investment-scorecard.md",
+      "sample": "prompts/m365-relationship-investment-scorecard",
+      "app": "copilot-chat-work",
+      "chars": 1223
+    },
+    {
+      "file": "pnp-prompts-m365-releasenotes-from-devops-email-markdown.md",
+      "sample": "prompts/m365-releasenotes-from-devops-email-markdown",
+      "app": "outlook",
+      "chars": 790
+    },
+    {
+      "file": "pnp-prompts-m365-researcher-ego-booster.md",
+      "sample": "prompts/m365-researcher-ego-booster",
+      "app": "researcher",
+      "chars": 490
+    },
+    {
+      "file": "pnp-prompts-m365-risk-analysis.md",
+      "sample": "prompts/m365-risk-analysis",
+      "app": "copilot-chat-work",
+      "chars": 323
+    },
+    {
+      "file": "pnp-prompts-m365-risk-analysis-meeting-minutes-prompt.md",
+      "sample": "prompts/m365-risk-analysis-meeting-minutes-prompt",
+      "app": "teams",
+      "chars": 390
+    },
+    {
+      "file": "pnp-prompts-m365-roast-my-work-habits-prompt.md",
+      "sample": "prompts/m365-roast-my-work-habits-prompt",
+      "app": "copilot-chat-work",
+      "chars": 109
+    },
+    {
+      "file": "pnp-prompts-m365-rose-advisor.md",
+      "sample": "prompts/m365-rose-advisor",
+      "app": "copilot-chat-work",
+      "chars": 359
+    },
+    {
+      "file": "pnp-prompts-m365-sharepoint-content-search.md",
+      "sample": "prompts/m365-sharepoint-content-search",
+      "app": "teams",
+      "chars": 89
+    },
+    {
+      "file": "pnp-prompts-m365-sharepoint-spfx-version-update-prompt.md",
+      "sample": "prompts/m365-sharepoint-SPFx-version-update-prompt",
+      "app": "copilot-chat-work",
+      "chars": 56
+    },
+    {
+      "file": "pnp-prompts-m365-summarise-chat-group-prompt.md",
+      "sample": "prompts/m365-summarise-chat-group-prompt",
+      "app": "copilot-chat-work",
+      "chars": 56
+    },
+    {
+      "file": "pnp-prompts-m365-summarise-email.md",
+      "sample": "prompts/m365-summarise-email",
+      "app": "outlook",
+      "chars": 157
+    },
+    {
+      "file": "pnp-prompts-m365-summarise-most-recent-discussion-in-well-format-prompt.md",
+      "sample": "prompts/m365-summarise-most-recent-discussion-in-well-format-prompt",
+      "app": "copilot-chat-work",
+      "chars": 340
+    },
+    {
+      "file": "pnp-prompts-m365-summarize-responses-as-page.md",
+      "sample": "prompts/m365-summarize-responses-as-page",
+      "app": "copilot-chat-work",
+      "chars": 403
+    },
+    {
+      "file": "pnp-prompts-m365-task-recovery-assistant.md",
+      "sample": "prompts/m365-task-recovery-assistant",
+      "app": "copilot-chat-work",
+      "chars": 953
+    },
+    {
+      "file": "pnp-prompts-m365-team-retrospective-minutes-prompt.md",
+      "sample": "prompts/m365-team-retrospective-minutes-prompt",
+      "app": "copilot-chat-work",
+      "chars": 231
+    },
+    {
+      "file": "pnp-prompts-m365-teams-meeting-action-items.md",
+      "sample": "prompts/m365-teams-meeting-action-items",
+      "app": "teams",
+      "chars": 288
+    },
+    {
+      "file": "pnp-prompts-m365-teams-sprint-summary.md",
+      "sample": "prompts/m365-teams-sprint-summary",
+      "app": "teams",
+      "chars": 132
+    },
+    {
+      "file": "pnp-prompts-m365-test-case-generator-prompt.md",
+      "sample": "prompts/m365-test-case-generator-prompt",
+      "app": "copilot-chat-work",
+      "chars": 2184
+    },
+    {
+      "file": "pnp-prompts-m365-tic-tac-toe-game-prompt.md",
+      "sample": "prompts/m365-tic-tac-toe-game-prompt",
+      "app": "copilot-chat-work",
+      "chars": 1416
+    },
+    {
+      "file": "pnp-prompts-m365-time-finder-meeting-prerequisite-prompt.md",
+      "sample": "prompts/m365-time-finder-meeting-prerequisite-prompt",
+      "app": "teams",
+      "chars": 1092
+    },
+    {
+      "file": "pnp-prompts-m365-top-5-tasks-of-the-day.md",
+      "sample": "prompts/m365-top-5-tasks-of-the-day",
+      "app": "copilot-chat-work",
+      "chars": 245
+    },
+    {
+      "file": "pnp-prompts-m365-top10-bullet-points-in-document.md",
+      "sample": "prompts/m365-top10_bullet_points_in_document",
+      "app": "copilot-chat-work",
+      "chars": 68
+    },
+    {
+      "file": "pnp-prompts-m365-training-workshop-summary-prompt.md",
+      "sample": "prompts/m365-training-workshop-summary-prompt",
+      "app": "copilot-chat-work",
+      "chars": 426
+    },
+    {
+      "file": "pnp-prompts-m365-understanding-mode.md",
+      "sample": "prompts/m365-understanding-mode",
+      "app": "copilot-chat-work",
+      "chars": 693
+    },
+    {
+      "file": "pnp-prompts-m365-upcoming-meeting-prompt.md",
+      "sample": "prompts/m365-upcoming-meeting-prompt",
+      "app": "teams",
+      "chars": 319
+    },
+    {
+      "file": "pnp-prompts-m365-upcoming-meetings-prompt.md",
+      "sample": "prompts/m365-upcoming-meetings-prompt",
+      "app": "teams",
+      "chars": 243
+    },
+    {
+      "file": "pnp-prompts-m365-websearch-traveldestination-prompt.md",
+      "sample": "prompts/m365-websearch-traveldestination-prompt",
+      "app": "copilot-chat-work",
+      "chars": 227
+    },
+    {
+      "file": "pnp-prompts-m365-weekly-highlights-summary.md",
+      "sample": "prompts/m365-weekly-highlights-summary",
+      "app": "copilot-chat-work",
+      "chars": 1459
+    },
+    {
+      "file": "pnp-prompts-m365-work-productivity-and-distractions-check.md",
+      "sample": "prompts/m365-work-productivity-and-distractions-check",
+      "app": "copilot-chat-work",
+      "chars": 992
+    },
+    {
+      "file": "pnp-prompts-m365-work-unwrapped-2026.md",
+      "sample": "prompts/m365-work-unwrapped-2026",
+      "app": "pages-notebooks",
+      "chars": 4512
+    },
+    {
+      "file": "pnp-prompts-m365-workiq-persona-sketch.md",
+      "sample": "prompts/m365-workiq-persona-sketch",
+      "app": "copilot-chat-work",
+      "chars": 506
+    },
+    {
+      "file": "pnp-prompts-m365-wrapup-day-tomo-planner.md",
+      "sample": "prompts/m365-wrapup-day-tomo-planner",
+      "app": "copilot-chat-work",
+      "chars": 1084
+    },
+    {
+      "file": "pnp-prompts-m365-year-as-blockbuster-movie-poster-prompt.md",
+      "sample": "prompts/m365-year-as-blockbuster-movie-poster-prompt",
+      "app": "copilot-chat-work",
+      "chars": 367
+    },
+    {
+      "file": "pnp-prompts-ppt-welcome-slide-prompt.md",
+      "sample": "prompts/ppt-welcome-slide-prompt",
+      "app": "powerpoint",
+      "chars": 108
+    },
+    {
+      "file": "pnp-prompts-whiteboard-intranet-ideation-prompt.md",
+      "sample": "prompts/whiteboard-intranet-ideation-prompt",
+      "app": "copilot-chat-work",
+      "chars": 348
+    },
+    {
+      "file": "pnp-prompts-word-sales-proposal-with-file-reference-prompt.md",
+      "sample": "prompts/word-sales-proposal-with-file-reference-prompt",
+      "app": "word",
+      "chars": 609
+    },
+    {
+      "file": "pnp-prompts-word-write-prompt-guidance-best-practices-prompt.md",
+      "sample": "prompts/word-write-prompt-guidance-best-practices-prompt",
+      "app": "word",
+      "chars": 418
+    },
+    {
+      "file": "pnp-skills-my-community-year-unwrapped.md",
+      "sample": "skills/my-community-year-unwrapped",
+      "app": "copilot-chat-work",
+      "chars": 41739
+    },
+    {
+      "file": "pnp-skills-prompt-context-engineer.md",
+      "sample": "skills/prompt-context-engineer",
+      "app": "pages-notebooks",
+      "chars": 7540
+    },
+    {
+      "file": "pnp-skills-prompt-of-the-week.md",
+      "sample": "skills/prompt-of-the-week",
+      "app": "pages-notebooks",
+      "chars": 8427
+    },
+    {
+      "file": "pnp-skills-self-awareness-review.md",
+      "sample": "skills/self-awareness-review",
+      "app": "pages-notebooks",
+      "chars": 7332
+    },
+    {
+      "file": "pnp-skills-weekly-pacing.md",
+      "sample": "skills/weekly-pacing",
+      "app": "pages-notebooks",
+      "chars": 5699
+    }
+  ],
+  "skipped": [
+    {
+      "sample": "agent-instructions/childrens-book-recommender",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/communication-assistant",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/conference-session-summarizer",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/creator-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/critical-thinking",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/customer-comments-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/daily-chore-children",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/elevator-pitch-alchemist",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/executive-orchestrator",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/finance-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/learning-path-architect",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/m365-dental-care-advisor",
+      "reason": "excluded_offtopic_consumer"
+    },
+    {
+      "sample": "agent-instructions/mental-health-first-aider-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/peace-keeper-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/personal-insurance-advisor-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/polyglot-pal",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/prompt-assistance",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/prompt-coach-supreme",
+      "reason": "excluded_github_copilot_text: GitHub Copilot"
+    },
+    {
+      "sample": "agent-instructions/scrum-master-product-owner",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/smart-crop-doctor",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/smart-meal-planner-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/socratic-tutor",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/soulspace-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/specific-research-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/sprint-governance-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/strategic-mind-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/vendor-intake-approval-agent",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/warhol-emoji-factory",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "agent-instructions/women-in-tech-spotlight",
+      "reason": "non_m365_product: ['Copilot']"
+    },
+    {
+      "sample": "prompts/github-adaptivecard-prompt",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "prompts/github-copilot-fix-code",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "prompts/github-powerplatform-patchfunction",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "prompts/github-powershell-prompt",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "prompts/m365-80s-legends",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/m365-ai-profile",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/m365-company-party-planner",
+      "reason": "excluded_offtopic_consumer"
+    },
+    {
+      "sample": "prompts/m365-Copilot-LifeCoach",
+      "reason": "excluded_offtopic_consumer"
+    },
+    {
+      "sample": "prompts/m365-generate-timesheet",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "prompts/m365-information-format-pppp-prompt",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/m365-professional-headshot-prompt",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/m365-tenant-compliance-and-security-summary-report",
+      "reason": "non_m365_product: ['Microsoft Copilot', 'Microsoft 365']"
+    },
+    {
+      "sample": "prompts/m365-yearly-performance-review-prompt",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/microsoft-learner-note-taking-product-idea-prompt",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/ppt-sales-report-prompt",
+      "reason": "non_m365_product: ['Microsoft Copilot']"
+    },
+    {
+      "sample": "prompts/vscode-daily-usage-summary-prompt",
+      "reason": "excluded_github_copilot_text: vscode"
+    },
+    {
+      "sample": "prompts/wellness-influencer-content-creator",
+      "reason": "non_m365_product: ['Microsoft Copilot on macOS', 'Microsoft Copilot']"
+    },
+    {
+      "sample": "skills/api-docs-generator",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/code-review-csharp",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/copilot-studio-documenter",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/copilot-studio-eval-test-set",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/dataverse-fetchxml-builder",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/dataverse-schema-architect",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/mcp-server-review",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/photo-booth",
+      "reason": "excluded_offtopic_consumer"
+    },
+    {
+      "sample": "skills/powerapps-canvas-yaml-generator",
+      "reason": "excluded_github_copilot_product"
+    },
+    {
+      "sample": "skills/solution-deployment-readiness",
+      "reason": "excluded_github_copilot_product"
+    }
+  ]
+}

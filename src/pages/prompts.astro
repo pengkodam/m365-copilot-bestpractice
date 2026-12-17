@@ -1,0 +1,16 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import PromptExplorer from '../components/PromptExplorer.astro';
+---
+
+<StarlightPage
+  frontmatter={{
+    title: 'Interactive Prompt Explorer',
+    description:
+      'Filterable Microsoft 365 Copilot prompt and agent-instruction library — Python (=PY(), Retrieval API), Ponytail token optimization, Declarative Agents, and daily M365 apps.',
+    tableOfContents: false,
+  }}
+  hasSidebar={true}
+>
+  <PromptExplorer />
+</StarlightPage>

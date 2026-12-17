@@ -1,0 +1,53 @@
+/* Custom styles for M365 Copilot Dev Playbook */
+
+:root {
+  --sl-color-accent-low: #13253a;
+  --sl-color-accent: #0f6cbd;
+  --sl-color-accent-high: #7cc0ff;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #e6f2fb;
+  --sl-color-accent: #0f6cbd;
+  --sl-color-accent-high: #0a4980;
+}
+
+.playbook-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--sl-color-gray-5);
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-text);
+  line-height: 1.4;
+}
+
+.playbook-badge--accent {
+  border-color: var(--sl-color-accent);
+  color: var(--sl-color-accent-high);
+  background: color-mix(in srgb, var(--sl-color-accent) 14%, transparent);
+}
+
+.playbook-badge--ok {
+  border-color: #2e8540;
+  color: #53c46b;
+  background: color-mix(in srgb, #2e8540 14%, transparent);
+}
+
+:root[data-theme='light'] .playbook-badge--ok {
+  color: #1b652a;
+}
+
+.playbook-badge--warn {
+  border-color: #c27803;
+  color: #f0ad4e;
+  background: color-mix(in srgb, #c27803 14%, transparent);
+}
+
+:root[data-theme='light'] .playbook-badge--warn {
+  color: #8a5300;
+}

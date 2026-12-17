@@ -1,0 +1,27 @@
+version: 0.2
+
+# AWS CodeBuild specification for migrating this repo from GitHub Pages
+# to AWS CodeCommit -> CodeBuild -> S3 / CloudFront static hosting.
+env:
+  variables:
+    SITE_URL: "https://example.com"
+    BASE_PATH: "/"
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+      python: 3.12
+    commands:
+      - npm ci
+  pre_build:
+    commands:
+      - python3 scripts/validate_content.py
+  build:
+    commands:
+      - npm run build
+
+artifacts:
+  base-directory: dist
+  files:
+    - "**/*"
